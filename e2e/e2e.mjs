@@ -1,5 +1,7 @@
-// End-to-end run in a real browser engine with the real crypto: create a vault by drawing,
-// add a note, lock, reopen with the same pattern, check another pattern opens a separate empty vault.
+// End-to-end journey in a real browser engine, running Porchlight's real rules with the stand-in partner:
+// sign up, invite, partner joins, answer, reveal, heart, reload (data kept), pack sample, paywall, Plus,
+// a locked question opens, history, rename, unlink, delete.
+// Build with EXPO_PUBLIC_E2E=1 so the stand-in partner acts within seconds.
 import chromium from '@sparticuz/chromium';
 import puppeteer from 'puppeteer-core';
 import http from 'node:http';
@@ -9,98 +11,118 @@ const server = http.createServer((req, res) => handler(req, res, { public: proce
 await new Promise((r) => server.listen(8767, r));
 const browser = await puppeteer.launch({ executablePath: await chromium.executablePath(), args: chromium.args, headless: true });
 const page = await browser.newPage();
-await page.setViewport({ width: 393, height: 852, deviceScaleFactor: 1 });
+await page.setViewport({ width: 393, height: 852, deviceScaleFactor: 1, isMobile: true, hasTouch: true });
 const errors = [];
 page.on('pageerror', (e) => errors.push(e.message));
+page.on('dialog', (d) => d.accept());
 let step = 0;
 const ok = (m) => console.log(`  ✓ ${++step}. ${m}`);
 const fail = async (m) => { console.log(`  ✗ ${m}`); await page.screenshot({ path: '/tmp/e2e-fail.png' }); await browser.close(); server.close(); process.exit(1); };
-
-async function draw(testId, dots) {
-  const el = await page.waitForSelector(`[data-testid="${testId}"]`, { visible: true });
-  const box = await el.boundingBox();
-  const cell = box.width / 4;
-  const pt = (d) => ({ x: box.x + (d % 4) * cell + cell / 2, y: box.y + Math.floor(d / 4) * cell + cell / 2 });
-  const p0 = pt(dots[0]);
-  await page.mouse.move(p0.x, p0.y);
-  await page.mouse.down();
-  for (const d of dots.slice(1)) {
-    const p = pt(d);
-    await page.mouse.move(p.x, p.y, { steps: 6 });
-  }
-  await page.mouse.up();
-}
 const text = () => page.evaluate(() => document.body.innerText);
-const waitText = async (t, ms = 15000) => {
-  try { await page.waitForFunction((t) => document.body.innerText.includes(t), { timeout: ms }, t); } catch { await fail(`never saw "${t}". Page: ${(await text()).slice(0, 200)}`); }
+const sel = (id) => `[data-testid="${id}"]`;
+const wait = async (id, ms = 15000) => {
+  try { return await page.waitForSelector(sel(id), { visible: true, timeout: ms }); } catch { await fail(`never saw ${id}. Page: ${(await text()).replace(/\s+/g, ' ').slice(0, 300)}`); }
 };
+const waitText = async (t, ms = 15000) => {
+  try { await page.waitForFunction((t) => document.body.innerText.includes(t), { timeout: ms }, t); } catch { await fail(`never saw "${t}". Page: ${(await text()).replace(/\s+/g, ' ').slice(0, 300)}`); }
+};
+const click = async (id) => { const el = await wait(id); await el.click(); await new Promise((r) => setTimeout(r, 250)); };
+const type = async (id, value) => { const el = await wait(id); await el.click(); await page.keyboard.type(value, { delay: 5 }); };
 
-await page.goto('http://localhost:8767/?demo=onboarding', { waitUntil: 'networkidle0' });
-for (let i = 0; i < 3; i++) { await page.click('[data-testid="onboarding-next"]'); await new Promise((r) => setTimeout(r, 150)); }
-await waitText('Draw your pattern');
-ok('onboarding slides lead to pattern setup');
+await page.goto('http://localhost:8767/', { waitUntil: 'networkidle0' });
+await page.evaluate(() => localStorage.clear());
+await page.goto('http://localhost:8767/', { waitUntil: 'networkidle0' });
+await wait('welcome-start');
+ok('welcome screen');
+await click('welcome-start');
+await type('name-input', 'Ana');
+await click('name-continue');
+const codeEl = await wait('invite-code');
+const code = (await codeEl.evaluate((e) => e.innerText)).replace(/\s/g, '');
+if (!/^[A-Z]{6}$/.test(code)) await fail(`bad invite code "${code}"`);
+ok(`signed up, invite code ${code}`);
+await click('invite-skip');
+await waitText('Ana & Sam', 20000);
+ok('stand-in partner joined with the code');
 
-await draw('pattern-pad', [0, 1]);
-await waitText('Connect at least 4 dots');
-ok('a 2-dot pattern is rejected');
+const question = await (await wait('today-question')).evaluate((e) => e.innerText);
+await type('today-composer-input', 'The way you say good morning.');
+await click('today-composer-submit');
+await wait('today-mine');
+await wait('today-hidden');
+if ((await text()).includes('You make the house')) await fail('partner answer visible before reveal');
+ok('answered; partner’s answer stays hidden');
+await wait('today-revealed', 20000);
+const revealed = await text();
+if (!revealed.includes('The way you say good morning.')) await fail('my answer missing after reveal');
+ok('partner answered and both answers revealed');
+await click('today-partner-heart');
+await page.waitForSelector('[aria-label="Remove heart"]', { timeout: 5000 }).catch(() => fail('heart did not stick'));
+ok('hearted partner’s answer');
+const streak = await (await wait('streak')).evaluate((e) => e.innerText);
+if (streak.trim() !== '1') await fail(`streak should be 1, got ${streak}`);
+ok('streak is 1');
 
-const MAIN = [0, 5, 10, 15, 11, 7];
-await draw('pattern-pad', MAIN);
-await waitText('Draw the same pattern again');
-await draw('pattern-pad', [3, 2, 1, 0]);
-await waitText('didn’t match');
-ok('a mismatched confirmation is caught');
+await page.reload({ waitUntil: 'networkidle0' });
+await wait('today-revealed');
+if (!(await text()).includes(question.split('\n').pop())) await fail('question changed after reload');
+ok('reload keeps you signed in with today’s answers');
 
-await draw('pattern-pad', MAIN);
-await waitText('Draw the same pattern again');
-await draw('pattern-pad', MAIN);
-await page.waitForSelector('[data-testid="empty-vault"]', { timeout: 20000 }).catch(() => fail('vault did not open after confirming'));
-ok('confirming the pattern opens a new empty vault (real scrypt + XChaCha20 in the browser)');
+await click('tab-explore');
+await click('pack-date-night');
+await click('pq-dn01');
+await type('thread-composer-input', 'Dinner on the roof.');
+await click('thread-composer-submit');
+await wait('thread-revealed', 20000);
+ok('free pack question answered and revealed');
+await click('thread-back');
+await click('pq-dn02');
+await wait('paywall-buy');
+const fine = await (await wait('paywall-fine')).evaluate((e) => e.innerText);
+if (!fine.includes('Free for 7 days')) await fail(`trial terms missing: ${fine}`);
+ok('locked question opens the paywall with trial terms');
+await click('plan-lifetime');
+await waitText('Continue with Lifetime');
+await click('plan-annual');
+await click('paywall-buy');
+await wait('pq-dn02');
+await click('pq-dn02');
+await wait('thread-composer-input');
+ok('bought Plus (simulated); locked question now opens');
+await click('thread-back');
+await click('pack-back');
+await wait('plus-badge');
+ok('Explore shows Plus');
 
-await page.click('[data-testid="add-button"]');
-await page.click('[data-testid="add-note"]');
-await page.type('[data-testid="note-title"]', 'Bank codes');
-await page.type('[data-testid="note-body"]', 'backup code 1234-5678');
-await page.click('[data-testid="note-save"]');
-await page.waitForSelector('[data-testid="tile-Bank codes"]', { timeout: 10000 }).catch(() => fail('note did not appear'));
-ok('a secure note is saved and shown in the vault');
+await click('tab-together');
+await wait('history-empty');
+const stat = await (await wait('stat-streak')).evaluate((e) => e.innerText);
+if (!stat.startsWith('1')) await fail(`together streak wrong: ${stat}`);
+ok('Together shows the streak, history starts tomorrow');
 
-await page.click('[data-testid="lock-button"]');
-await page.waitForSelector('[data-testid="lock-pad"]');
-if ((await text()).includes('Bank codes')) await fail('note still visible after locking');
-ok('locking hides everything');
+await click('tab-today');
+await click('open-settings');
+await click('settings-name');
+const input = await wait('settings-name-input');
+await input.click();
+await page.keyboard.down('Control'); await page.keyboard.press('a'); await page.keyboard.up('Control');
+await page.keyboard.press('Backspace');
+await page.keyboard.type('Annie');
+await click('settings-name-save');
+await waitText('Annie');
+if ((await text()).includes('AnaAnnie')) await fail('rename appended instead of replacing');
+ok('renamed in settings');
+await click('settings-unlink');
+await waitText('Waiting for your partner');
+await page.screenshot({ path: '/tmp/after-unlink.png' });
+ok('unlinked from partner');
+await click('open-settings');
+await wait('settings-invite');
+await click('settings-delete');
+await wait('welcome-start');
+ok('deleted account returns to welcome');
 
-await draw('lock-pad', [12, 13, 14, 15, 11]);
-await page.waitForSelector('[data-testid="empty-vault"]', { timeout: 20000 }).catch(() => fail('second pattern did not open a vault'));
-if ((await text()).includes('Bank codes')) await fail('second vault shows the first vault’s note');
-ok('a different pattern opens a separate, empty vault');
-
-await page.click('[data-testid="lock-button"]');
-await draw('lock-pad', MAIN);
-await page.waitForSelector('[data-testid="tile-Bank codes"]', { timeout: 20000 }).catch(() => fail('original vault did not reopen'));
-ok('the original pattern reopens the original vault');
-
-await page.click('[data-testid="tile-Bank codes"]');
-await page.waitForFunction(() => document.querySelector('[data-testid="note-body"]')?.value?.includes('1234-5678'), { timeout: 10000 }).catch(() => fail('note text did not decrypt'));
-ok('the note decrypts with its original text');
-
-// Free limit -> paywall: try adding files (Pro feature)
-await page.goBack().catch(() => {});
-await page.goto('http://localhost:8767/?demo=vault', { waitUntil: 'networkidle0' });
-await page.click('[data-testid="add-button"]');
-await page.click('[data-testid="add-files"]');
-await page.waitForSelector('[data-testid="paywall-buy"]', { timeout: 8000 }).catch(() => fail('files did not trigger the paywall'));
-ok('adding files on the free plan opens the paywall');
-await page.click('[data-testid="plan-annual"]');
-await waitText('Continue with Yearly');
-await page.click('[data-testid="plan-lifetime"]');
-await waitText('Unlock forever for $39.99');
-ok('plan picker switches between yearly and lifetime');
-await page.click('[data-testid="paywall-close"]');
-await page.waitForSelector('[data-testid="vault-grid"]');
-ok('closing the paywall returns to the vault');
-
-if (errors.length) await fail('page errors: ' + errors.join(' | '));
-console.log(`E2E passed: ${step} steps`);
+if (errors.length) await fail(`JS errors: ${errors.join(' | ')}`);
+console.log(`E2E passed (${step} steps)`);
 await browser.close();
 server.close();

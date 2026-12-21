@@ -2,8 +2,19 @@
   "cli": { "version": ">= 16.0.0", "appVersionSource": "remote" },
   "build": {
     "development": { "developmentClient": true, "distribution": "internal" },
-    "preview": { "distribution": "internal", "android": { "buildType": "apk" } },
-    "production": { "autoIncrement": true }
+    "preview": {
+      "distribution": "internal",
+      "android": { "buildType": "apk" },
+      "env": { "EXPO_PUBLIC_API_URL": "https://REPLACE.workers.dev" }
+    },
+    "production": {
+      "autoIncrement": true,
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://REPLACE.workers.dev",
+        "EXPO_PUBLIC_REVENUECAT_IOS_KEY": "appl_REPLACE",
+        "EXPO_PUBLIC_REVENUECAT_ANDROID_KEY": "goog_REPLACE"
+      }
+    }
   },
   "submit": {
     "production": {

@@ -1,0 +1,8 @@
+# Slow CI emulators sometimes show a system "isn't responding" dialog. Tap Wait if it's there.
+appId: app.porchlight.couples
+---
+- runFlow:
+    when:
+      visible: ".*isn't responding.*"
+    commands:
+      - tapOn: "Wait"

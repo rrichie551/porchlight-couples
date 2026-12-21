@@ -40,7 +40,7 @@ yarn-error.*
 /ios
 /android
 
-# Starlock
+# Porchlight
 dist-web/
 dist-shots/
 e2e/node_modules/
@@ -49,3 +49,5 @@ ios/
 android/
 e2e/node_modules/
 store/raw/
+.wrangler/
+e2e/package-lock.json

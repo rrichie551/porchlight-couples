@@ -1,8 +1,8 @@
 {
-  "name": "starlock-e2e",
+  "name": "porchlight-e2e",
   "private": true,
   "type": "module",
-  "description": "Browser tests: real crypto end to end, and layout checks on 11 phone and tablet sizes. Run `npm run e2e` from the app folder.",
+  "description": "Browser tests: full user journey and layout checks on 11 phone and tablet sizes; store screenshots. Run `npm run e2e` from the app folder.",
   "dependencies": {
     "@sparticuz/chromium": "*",
     "puppeteer-core": "*",

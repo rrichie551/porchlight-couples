@@ -12,19 +12,27 @@ fs.mkdirSync(outDir, { recursive: true });
 export const DEVICES = [
   ['iphone-se', 375, 667, 2], ['iphone-13-mini', 375, 812, 3], ['iphone-16', 393, 852, 3], ['iphone-16-pro-max', 440, 956, 3],
   ['android-small', 360, 640, 2], ['pixel-8', 412, 915, 2.6], ['galaxy-fold-closed', 344, 882, 3],
-  ['ipad-mini', 744, 1133, 2], ['ipad-pro-13', 1024, 1366, 2], ['android-tablet', 800, 1280, 2], ['phone-landscape', 852, 393, 3],
+  ['ipad-mini', 744, 1133, 2], ['ipad-pro-13', 1024, 1366, 2], ['android-tablet', 800, 1280, 2], ['ipad-landscape', 1366, 1024, 2],
 ];
 const SCREENS = [
-  ['onboarding', 'demo=onboarding', 'onboarding-next'],
-  ['lock', 'demo=lock', 'lock-pad'],
-  ['vault', 'demo=vault', 'vault-grid'],
-  ['vault-full', 'demo=vault&count=44', 'nudge'],
-  ['empty', 'demo=empty', 'empty-vault'],
-  ['paywall', 'demo=paywall&feature=unlimited', 'paywall-buy'],
-  ['settings', 'demo=settings', 'settings-upgrade'],
-  ['note', 'demo=note', 'note-save'],
-  ['viewer', 'demo=viewer', 'viewer-back'],
-  ['backup', 'demo=backup&pro=1', 'backup-pw'],
+  ['welcome', 'demo=welcome', 'welcome-start'],
+  ['name', 'demo=name', 'name-input'],
+  ['invite', 'demo=invite', 'invite-code'],
+  ['join', 'demo=join-new', 'join-input'],
+  ['today-new', 'demo=today-new&ask=1', 'today-composer-input'],
+  ['today-waiting', 'demo=today-waiting&ask=1', 'today-nudge'],
+  ['today-partner', 'demo=today-partner', 'today-hidden'],
+  ['today-revealed', 'demo=today-revealed', 'today-revealed'],
+  ['today-solo', 'demo=today-solo', 'invite-card'],
+  ['together', 'demo=together', 'history-locked'],
+  ['together-plus', 'demo=together&plus=1', 'history-list'],
+  ['explore', 'demo=explore', 'pack-flirty'],
+  ['pack', 'demo=pack', 'pq-dn01'],
+  ['thread', 'demo=thread', 'thread-revealed'],
+  ['day', 'demo=day', 'thread-revealed'],
+  ['paywall', 'demo=paywall', 'paywall-buy'],
+  ['paywall-owned', 'demo=paywall&plus=1', 'paywall-done'],
+  ['settings', 'demo=settings', 'settings-delete'],
 ];
 
 const server = http.createServer((req, res) => handler(req, res, { public: distDir, rewrites: [{ source: '**', destination: '/index.html' }] }));

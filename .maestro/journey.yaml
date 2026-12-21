@@ -1,0 +1,81 @@
+# Whole journey on a simulator/emulator. The CI build runs Porchlight's rules on the device with a
+# stand-in partner ("Sam") who joins with your code and answers a moment after you do.
+appId: app.porchlight.couples
+---
+- launchApp:
+    clearState: true
+    clearKeychain: true
+- runFlow: dismiss-anr.yaml
+- extendedWaitUntil:
+    visible:
+      id: "welcome-start"
+    timeout: 30000
+- takeScreenshot: 01-welcome
+- tapOn:
+    id: "welcome-start"
+- tapOn:
+    id: "name-input"
+- inputText: "Ana"
+- tapOn:
+    id: "name-continue"
+- extendedWaitUntil:
+    visible:
+      id: "invite-code"
+    timeout: 15000
+- takeScreenshot: 02-invite
+- tapOn:
+    id: "invite-skip"
+- extendedWaitUntil:
+    visible: "Ana & Sam"
+    timeout: 20000
+- runFlow: dismiss-anr.yaml
+- takeScreenshot: 03-today
+- tapOn:
+    id: "today-composer-input"
+- inputText: "The way you say good morning"
+- hideKeyboard
+- tapOn:
+    id: "today-composer-submit"
+- extendedWaitUntil:
+    visible:
+      id: "today-revealed"
+    timeout: 25000
+- takeScreenshot: 04-revealed
+- tapOn:
+    id: "today-partner-heart"
+- tapOn:
+    id: "tab-explore"
+- takeScreenshot: 05-explore
+- tapOn:
+    id: "pack-date-night"
+- tapOn:
+    id: "pq-dn02"
+- extendedWaitUntil:
+    visible:
+      id: "paywall-buy"
+    timeout: 10000
+- takeScreenshot: 06-paywall
+- scrollUntilVisible:
+    element:
+      id: "plan-lifetime"
+    direction: DOWN
+- tapOn:
+    id: "plan-lifetime"
+- assertVisible: "Continue with Lifetime"
+- tapOn:
+    id: "paywall-close"
+- assertVisible:
+    id: "pq-dn01"
+- tapOn:
+    id: "pack-back"
+- tapOn:
+    id: "tab-together"
+- assertVisible:
+    id: "stat-streak"
+- takeScreenshot: 07-together
+- tapOn:
+    id: "tab-today"
+- tapOn:
+    id: "open-settings"
+- assertVisible: "Settings"
+- takeScreenshot: 08-settings
