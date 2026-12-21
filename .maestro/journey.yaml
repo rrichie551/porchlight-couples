@@ -20,8 +20,10 @@ appId: app.porchlight.couples
 - assertVisible:
     id: "name-continue"
 - hideKeyboard
+# On iOS, hiding the keyboard can press Done, which already submits the name. Either way, the invite comes next.
 - tapOn:
     id: "name-continue"
+    optional: true
 - extendedWaitUntil:
     visible:
       id: "invite-code"
@@ -40,6 +42,7 @@ appId: app.porchlight.couples
 - hideKeyboard
 - tapOn:
     id: "today-composer-submit"
+    optional: true
 - extendedWaitUntil:
     visible:
       id: "today-revealed"
