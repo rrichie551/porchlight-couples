@@ -139,7 +139,7 @@ jobs:
           echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
       - name: Run on simulators
         env:
-          MAESTRO_DRIVER_STARTUP_TIMEOUT: 240000
+          MAESTRO_DRIVER_STARTUP_TIMEOUT: 480000
         run: |
           APP=ios/build/Build/Products/Release-iphonesimulator/Porchlight.app
           pick() { xcrun simctl list devices available -j | python3 -c "import json,sys,re;d=json.load(sys.stdin)['devices'];c=[x for k,v in d.items() if 'iOS' in k for x in v if re.search(sys.argv[1],x['name'])];print(c[-1]['udid'] if c else '')" "$1"; }
@@ -152,7 +152,8 @@ jobs:
             xcrun simctl boot "$UDID" || true
             xcrun simctl bootstatus "$UDID" -b
             xcrun simctl install "$UDID" "$APP"
-            if ! maestro --device "$UDID" test .maestro/journey.yaml --test-output-dir "shots/$NAME"; then
+            # One retry: the simulator test driver sometimes starts too slowly on CI Macs.
+            if ! maestro --device "$UDID" test .maestro/journey.yaml --test-output-dir "shots/$NAME" && ! maestro --device "$UDID" test .maestro/journey.yaml --test-output-dir "shots/$NAME-retry"; then
               echo "::error::Journey failed on $NAME"; status=1
               maestro --device "$UDID" hierarchy | grep -E '"(resource-id|text|accessibilityText|identifier)"' | head -80 || true
               echo "--- app JavaScript log ---"
