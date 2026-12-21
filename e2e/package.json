@@ -1,0 +1,11 @@
+{
+  "name": "starlock-e2e",
+  "private": true,
+  "type": "module",
+  "description": "Browser tests: real crypto end to end, and layout checks on 11 phone and tablet sizes. Run `npm run e2e` from the app folder.",
+  "dependencies": {
+    "@sparticuz/chromium": "*",
+    "puppeteer-core": "*",
+    "serve-handler": "*"
+  }
+}

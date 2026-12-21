@@ -1,0 +1,16 @@
+name = "porchlight-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+# Create the database once with: npx wrangler d1 create porchlight
+# then paste its id below and run: npx wrangler d1 execute porchlight --remote --file=schema.sql
+[[d1_databases]]
+binding = "DB"
+database_name = "porchlight"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[vars]
+ENTITLEMENT_ID = "plus"
+ALLOWED_ORIGINS = ""
+
+# Secret, set with: npx wrangler secret put REVENUECAT_SECRET_KEY

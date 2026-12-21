@@ -1,0 +1,3276 @@
+{
+  "daily": [
+    {
+      "id": "d001",
+      "text": "What's a small thing I do that makes your day better?",
+      "kind": "light"
+    },
+    {
+      "id": "d002",
+      "text": "What was your first impression of me?",
+      "kind": "memory"
+    },
+    {
+      "id": "d003",
+      "text": "If our relationship were a movie, what genre would it be?",
+      "kind": "fun"
+    },
+    {
+      "id": "d004",
+      "text": "What's your ideal lazy Sunday morning?",
+      "kind": "light"
+    },
+    {
+      "id": "d005",
+      "text": "What's one thing you'd love us to do together this year?",
+      "kind": "future"
+    },
+    {
+      "id": "d006",
+      "text": "When do you feel most loved by me?",
+      "kind": "deep"
+    },
+    {
+      "id": "d007",
+      "text": "What's something that made you smile today?",
+      "kind": "light"
+    },
+    {
+      "id": "d008",
+      "text": "What song has been stuck in your head lately?",
+      "kind": "light"
+    },
+    {
+      "id": "d009",
+      "text": "When do you feel most like yourself?",
+      "kind": "deep"
+    },
+    {
+      "id": "d010",
+      "text": "If we opened a tiny shop together, what would it sell?",
+      "kind": "fun"
+    },
+    {
+      "id": "d011",
+      "text": "What do you remember most about the day we met?",
+      "kind": "memory"
+    },
+    {
+      "id": "d012",
+      "text": "What's a snack you could eat every day and never get bored of?",
+      "kind": "light"
+    },
+    {
+      "id": "d013",
+      "text": "Where would you love to travel with me someday?",
+      "kind": "future"
+    },
+    {
+      "id": "d014",
+      "text": "What's a moment you felt really proud of us?",
+      "kind": "deep"
+    },
+    {
+      "id": "d015",
+      "text": "What's one thing you're looking forward to this week?",
+      "kind": "light"
+    },
+    {
+      "id": "d016",
+      "text": "If you could have any animal as a sidekick, what would you pick?",
+      "kind": "fun"
+    },
+    {
+      "id": "d017",
+      "text": "What's something you're still learning about yourself?",
+      "kind": "deep"
+    },
+    {
+      "id": "d018",
+      "text": "What did you have for lunch today, and would you have it again?",
+      "kind": "light"
+    },
+    {
+      "id": "d019",
+      "text": "What's a meal we've shared that you still think about?",
+      "kind": "memory"
+    },
+    {
+      "id": "d020",
+      "text": "What's a word or phrase you say way too often?",
+      "kind": "light"
+    },
+    {
+      "id": "d021",
+      "text": "What does a really good day together look like to you?",
+      "kind": "deep"
+    },
+    {
+      "id": "d022",
+      "text": "What's a skill you'd like us to learn together?",
+      "kind": "future"
+    },
+    {
+      "id": "d023",
+      "text": "Which season suits you best, and why?",
+      "kind": "light"
+    },
+    {
+      "id": "d024",
+      "text": "What would your entrance song be?",
+      "kind": "fun"
+    },
+    {
+      "id": "d025",
+      "text": "What's a trip or outing of ours you'd do again tomorrow?",
+      "kind": "memory"
+    },
+    {
+      "id": "d026",
+      "text": "What's a fear you've gotten better at handling?",
+      "kind": "deep"
+    },
+    {
+      "id": "d027",
+      "text": "What's a smell that instantly puts you in a good mood?",
+      "kind": "light"
+    },
+    {
+      "id": "d028",
+      "text": "What's the best thing you've watched recently?",
+      "kind": "light"
+    },
+    {
+      "id": "d029",
+      "text": "When did you first feel you could really trust me?",
+      "kind": "deep"
+    },
+    {
+      "id": "d030",
+      "text": "What fictional world would you most want to live in?",
+      "kind": "fun"
+    },
+    {
+      "id": "d031",
+      "text": "When did you first realize you really liked me?",
+      "kind": "memory"
+    },
+    {
+      "id": "d032",
+      "text": "What's your go-to order at a coffee shop?",
+      "kind": "light"
+    },
+    {
+      "id": "d033",
+      "text": "What does a perfect ordinary day look like for us in five years?",
+      "kind": "future"
+    },
+    {
+      "id": "d034",
+      "text": "What's something you wish more people understood about you?",
+      "kind": "deep"
+    },
+    {
+      "id": "d035",
+      "text": "What's a small luxury you'd never give up?",
+      "kind": "light"
+    },
+    {
+      "id": "d036",
+      "text": "If you could instantly master one instrument, which would it be?",
+      "kind": "fun"
+    },
+    {
+      "id": "d037",
+      "text": "What does feeling at home mean to you?",
+      "kind": "deep"
+    },
+    {
+      "id": "d038",
+      "text": "What's a chore you secretly don't mind doing?",
+      "kind": "light"
+    },
+    {
+      "id": "d039",
+      "text": "What's a song that reminds you of us?",
+      "kind": "memory"
+    },
+    {
+      "id": "d040",
+      "text": "What's your favorite way to spend a rainy afternoon?",
+      "kind": "light"
+    },
+    {
+      "id": "d041",
+      "text": "What's a belief you held strongly that's changed over time?",
+      "kind": "deep"
+    },
+    {
+      "id": "d042",
+      "text": "What's a tradition you'd like to start with me?",
+      "kind": "future"
+    },
+    {
+      "id": "d043",
+      "text": "What's a hobby you'd pick up if you had more time?",
+      "kind": "light"
+    },
+    {
+      "id": "d044",
+      "text": "What would be the title of your autobiography?",
+      "kind": "fun"
+    },
+    {
+      "id": "d045",
+      "text": "What's the funniest moment we've had together?",
+      "kind": "memory"
+    },
+    {
+      "id": "d046",
+      "text": "What's something that's been on your mind a lot lately?",
+      "kind": "deep"
+    },
+    {
+      "id": "d047",
+      "text": "What's the best compliment you've ever received?",
+      "kind": "light"
+    },
+    {
+      "id": "d048",
+      "text": "How can you tell when I'm having a hard day?",
+      "kind": "deep"
+    },
+    {
+      "id": "d049",
+      "text": "What app do you open first in the morning?",
+      "kind": "light"
+    },
+    {
+      "id": "d050",
+      "text": "If you were a kitchen appliance, which one would you be?",
+      "kind": "fun"
+    },
+    {
+      "id": "d051",
+      "text": "What's a photo of us you love, and why?",
+      "kind": "memory"
+    },
+    {
+      "id": "d052",
+      "text": "Are you a morning person, a night owl, or somewhere in between?",
+      "kind": "light"
+    },
+    {
+      "id": "d053",
+      "text": "What's a part of you that you'd like me to get to know better?",
+      "kind": "deep"
+    },
+    {
+      "id": "d054",
+      "text": "What's something you want to achieve in the next year?",
+      "kind": "future"
+    },
+    {
+      "id": "d055",
+      "text": "What's the last thing that made you laugh out loud?",
+      "kind": "light"
+    },
+    {
+      "id": "d056",
+      "text": "What's the strangest food combination you secretly enjoy?",
+      "kind": "fun"
+    },
+    {
+      "id": "d057",
+      "text": "What's a lesson you learned the hard way?",
+      "kind": "deep"
+    },
+    {
+      "id": "d058",
+      "text": "What's something you're weirdly good at?",
+      "kind": "light"
+    },
+    {
+      "id": "d059",
+      "text": "What's something I said early on that stuck with you?",
+      "kind": "memory"
+    },
+    {
+      "id": "d060",
+      "text": "What's your favorite way to unwind after a long day?",
+      "kind": "light"
+    },
+    {
+      "id": "d061",
+      "text": "Who has shaped the way you love people?",
+      "kind": "deep"
+    },
+    {
+      "id": "d062",
+      "text": "What's an adventure you'd like us to plan, big or small?",
+      "kind": "future"
+    },
+    {
+      "id": "d063",
+      "text": "What's a place nearby you'd love to explore together?",
+      "kind": "light"
+    },
+    {
+      "id": "d064",
+      "text": "If you came with a warning label, what would it say?",
+      "kind": "fun"
+    },
+    {
+      "id": "d065",
+      "text": "What was your favorite birthday growing up?",
+      "kind": "memory"
+    },
+    {
+      "id": "d066",
+      "text": "What makes you feel safe with someone?",
+      "kind": "deep"
+    },
+    {
+      "id": "d067",
+      "text": "What's the best gift you've ever given someone?",
+      "kind": "light"
+    },
+    {
+      "id": "d068",
+      "text": "What do you need most from me when you're stressed?",
+      "kind": "deep"
+    },
+    {
+      "id": "d069",
+      "text": "What's your comfort movie or show?",
+      "kind": "light"
+    },
+    {
+      "id": "d070",
+      "text": "Which celebrity would you want to plan your birthday party?",
+      "kind": "fun"
+    },
+    {
+      "id": "d071",
+      "text": "What's a teacher who made a difference for you?",
+      "kind": "memory"
+    },
+    {
+      "id": "d072",
+      "text": "What's a small win you had this week?",
+      "kind": "light"
+    },
+    {
+      "id": "d073",
+      "text": "What's a dream you've quietly let go of, and how do you feel about it?",
+      "kind": "deep"
+    },
+    {
+      "id": "d074",
+      "text": "What do you hope we're still doing when we're old?",
+      "kind": "future"
+    },
+    {
+      "id": "d075",
+      "text": "What's a sound you find relaxing?",
+      "kind": "light"
+    },
+    {
+      "id": "d076",
+      "text": "What's something you admire in me that I might not see in myself?",
+      "kind": "deep"
+    },
+    {
+      "id": "d077",
+      "text": "If you could swap lives with anyone for a day, who would it be?",
+      "kind": "fun"
+    },
+    {
+      "id": "d078",
+      "text": "What's your favorite thing about this time of year?",
+      "kind": "light"
+    },
+    {
+      "id": "d079",
+      "text": "What was your favorite hiding spot as a kid?",
+      "kind": "memory"
+    },
+    {
+      "id": "d080",
+      "text": "What's something you've been meaning to try but haven't yet?",
+      "kind": "light"
+    },
+    {
+      "id": "d081",
+      "text": "What's a value you'd never compromise on?",
+      "kind": "deep"
+    },
+    {
+      "id": "d082",
+      "text": "What's one thing you'd like to try for the first time next year?",
+      "kind": "future"
+    },
+    {
+      "id": "d083",
+      "text": "What's the best thing you've eaten this month?",
+      "kind": "light"
+    },
+    {
+      "id": "d084",
+      "text": "What useless superpower would you love to have?",
+      "kind": "fun"
+    },
+    {
+      "id": "d085",
+      "text": "What's a dish that tastes like home to you?",
+      "kind": "memory"
+    },
+    {
+      "id": "d086",
+      "text": "What's a compliment you find hard to accept, and why?",
+      "kind": "deep"
+    },
+    {
+      "id": "d087",
+      "text": "What's a book, show or podcast you'd recommend to me right now?",
+      "kind": "light"
+    },
+    {
+      "id": "d088",
+      "text": "What's something you're proud of that you rarely talk about?",
+      "kind": "deep"
+    },
+    {
+      "id": "d089",
+      "text": "What's a smell that reminds you of me?",
+      "kind": "light"
+    },
+    {
+      "id": "d090",
+      "text": "If we were a duo in a heist movie, who would be the mastermind?",
+      "kind": "fun"
+    },
+    {
+      "id": "d091",
+      "text": "What's a time you saw a side of me you didn't expect?",
+      "kind": "memory"
+    },
+    {
+      "id": "d092",
+      "text": "What's your favorite color right now, and has it changed over the years?",
+      "kind": "light"
+    },
+    {
+      "id": "d093",
+      "text": "What's the kindest thing you've ever done for yourself?",
+      "kind": "deep"
+    },
+    {
+      "id": "d094",
+      "text": "What's a goal you'd like me to help you with?",
+      "kind": "future"
+    },
+    {
+      "id": "d095",
+      "text": "What's one thing on your to-do list you'd love me to cheer you on for?",
+      "kind": "light"
+    },
+    {
+      "id": "d096",
+      "text": "What has our relationship taught you so far?",
+      "kind": "deep"
+    },
+    {
+      "id": "d097",
+      "text": "What would you name a boat if you owned one?",
+      "kind": "fun"
+    },
+    {
+      "id": "d098",
+      "text": "What's the most beautiful thing you saw this week?",
+      "kind": "light"
+    },
+    {
+      "id": "d099",
+      "text": "What did you think the first time you heard my laugh?",
+      "kind": "memory"
+    },
+    {
+      "id": "d100",
+      "text": "What's a way you've grown since we met?",
+      "kind": "deep"
+    },
+    {
+      "id": "d101",
+      "text": "What's a skill you'd love to learn from me?",
+      "kind": "light"
+    },
+    {
+      "id": "d102",
+      "text": "How would you like us to celebrate our next milestone?",
+      "kind": "future"
+    },
+    {
+      "id": "d103",
+      "text": "What do you cook or order when you want pure comfort?",
+      "kind": "light"
+    },
+    {
+      "id": "d104",
+      "text": "If animals could talk, which would be the rudest?",
+      "kind": "fun"
+    },
+    {
+      "id": "d105",
+      "text": "What's a small moment from our early days you still think about?",
+      "kind": "memory"
+    },
+    {
+      "id": "d106",
+      "text": "What's something you'd like us to be braver about?",
+      "kind": "deep"
+    },
+    {
+      "id": "d107",
+      "text": "What's a tiny habit of mine you've grown to love?",
+      "kind": "light"
+    },
+    {
+      "id": "d108",
+      "text": "What do you think makes a relationship last?",
+      "kind": "deep"
+    },
+    {
+      "id": "d109",
+      "text": "What's the best part of your usual day?",
+      "kind": "light"
+    },
+    {
+      "id": "d110",
+      "text": "What's your zombie apocalypse survival plan?",
+      "kind": "fun"
+    },
+    {
+      "id": "d111",
+      "text": "What's a place that will always remind you of us?",
+      "kind": "memory"
+    },
+    {
+      "id": "d112",
+      "text": "What's something you own that's worth very little but you'd hate to lose?",
+      "kind": "light"
+    },
+    {
+      "id": "d113",
+      "text": "What's one thing you wish you could tell your younger self?",
+      "kind": "deep"
+    },
+    {
+      "id": "d114",
+      "text": "What's a place you'd love to live at least once in your life?",
+      "kind": "future"
+    },
+    {
+      "id": "d115",
+      "text": "What's your favorite kind of weather for a walk?",
+      "kind": "light"
+    },
+    {
+      "id": "d116",
+      "text": "How do you like to be comforted when you're sad?",
+      "kind": "deep"
+    },
+    {
+      "id": "d117",
+      "text": "If you could only speak in song lyrics for a day, which artist would you pick?",
+      "kind": "fun"
+    },
+    {
+      "id": "d118",
+      "text": "What's a TV character you think I'm a bit like?",
+      "kind": "light"
+    },
+    {
+      "id": "d119",
+      "text": "What's a time things went wrong for us but turned out fun?",
+      "kind": "memory"
+    },
+    {
+      "id": "d120",
+      "text": "What's a worry you'd feel lighter sharing with me?",
+      "kind": "deep"
+    },
+    {
+      "id": "d121",
+      "text": "What's a dessert you'd cross town for?",
+      "kind": "light"
+    },
+    {
+      "id": "d122",
+      "text": "What would you like more of in our life together a year from now?",
+      "kind": "future"
+    },
+    {
+      "id": "d123",
+      "text": "What's a song that always gets you moving?",
+      "kind": "light"
+    },
+    {
+      "id": "d124",
+      "text": "What's a harmless conspiracy theory you'd invent just for fun?",
+      "kind": "fun"
+    },
+    {
+      "id": "d125",
+      "text": "What's something that makes you feel understood?",
+      "kind": "deep"
+    },
+    {
+      "id": "d126",
+      "text": "What's the best weekend we've ever had?",
+      "kind": "memory"
+    },
+    {
+      "id": "d127",
+      "text": "What's something you finished recently that felt good?",
+      "kind": "light"
+    },
+    {
+      "id": "d128",
+      "text": "Which part of your life feels most settled right now, and which feels least?",
+      "kind": "deep"
+    },
+    {
+      "id": "d129",
+      "text": "What's a store you could wander around for hours?",
+      "kind": "light"
+    },
+    {
+      "id": "d130",
+      "text": "If you could add one holiday to the calendar, what would it celebrate?",
+      "kind": "fun"
+    },
+    {
+      "id": "d131",
+      "text": "What's a message from me you remember?",
+      "kind": "memory"
+    },
+    {
+      "id": "d132",
+      "text": "What's your favorite thing to do when you have the place to yourself?",
+      "kind": "light"
+    },
+    {
+      "id": "d133",
+      "text": "What's something you're trying to forgive, in yourself or someone else?",
+      "kind": "deep"
+    },
+    {
+      "id": "d134",
+      "text": "What's a cause or community you'd like to get involved with?",
+      "kind": "future"
+    },
+    {
+      "id": "d135",
+      "text": "What's a game, app or puzzle you're hooked on right now?",
+      "kind": "light"
+    },
+    {
+      "id": "d136",
+      "text": "What does success look like to you these days?",
+      "kind": "deep"
+    },
+    {
+      "id": "d137",
+      "text": "What would our band be called?",
+      "kind": "fun"
+    },
+    {
+      "id": "d138",
+      "text": "Which emoji best sums up your week?",
+      "kind": "light"
+    },
+    {
+      "id": "d139",
+      "text": "What was your first concert or big live event?",
+      "kind": "memory"
+    },
+    {
+      "id": "d140",
+      "text": "What's a memory that still shapes how you see the world?",
+      "kind": "deep"
+    },
+    {
+      "id": "d141",
+      "text": "What's a little thing that instantly calms you down?",
+      "kind": "light"
+    },
+    {
+      "id": "d142",
+      "text": "What's a habit you'd like us to build together?",
+      "kind": "future"
+    },
+    {
+      "id": "d143",
+      "text": "Which cartoon character are you most like?",
+      "kind": "fun"
+    },
+    {
+      "id": "d144",
+      "text": "What's your favorite thing to see on your walk or commute?",
+      "kind": "light"
+    },
+    {
+      "id": "d145",
+      "text": "What's a moment you felt truly seen by someone?",
+      "kind": "deep"
+    },
+    {
+      "id": "d146",
+      "text": "What's a smell or sound that takes you right back to being a kid?",
+      "kind": "memory"
+    },
+    {
+      "id": "d147",
+      "text": "What's a word you love the sound of?",
+      "kind": "light"
+    },
+    {
+      "id": "d148",
+      "text": "How has your idea of love changed over the years?",
+      "kind": "deep"
+    },
+    {
+      "id": "d149",
+      "text": "What do you like most about your morning routine?",
+      "kind": "light"
+    },
+    {
+      "id": "d150",
+      "text": "If you could rename yourself, what name would you choose?",
+      "kind": "fun"
+    },
+    {
+      "id": "d151",
+      "text": "Who's an older person who looked out for you growing up?",
+      "kind": "memory"
+    },
+    {
+      "id": "d152",
+      "text": "What's your favorite way to celebrate good news?",
+      "kind": "light"
+    },
+    {
+      "id": "d153",
+      "text": "What's a small promise you'd like us to make to each other?",
+      "kind": "deep"
+    },
+    {
+      "id": "d154",
+      "text": "What's something you want to make with your own hands someday?",
+      "kind": "future"
+    },
+    {
+      "id": "d155",
+      "text": "What's a dish you'd love us to cook together?",
+      "kind": "light"
+    },
+    {
+      "id": "d156",
+      "text": "What's something you find hard to ask for?",
+      "kind": "deep"
+    },
+    {
+      "id": "d157",
+      "text": "What reality show would you be surprisingly good on?",
+      "kind": "fun"
+    },
+    {
+      "id": "d158",
+      "text": "What's a time you were really brave as a kid?",
+      "kind": "memory"
+    },
+    {
+      "id": "d159",
+      "text": "What's the best advice you've heard lately?",
+      "kind": "light"
+    },
+    {
+      "id": "d160",
+      "text": "What do you think we're really good at as a team?",
+      "kind": "deep"
+    },
+    {
+      "id": "d161",
+      "text": "What's something you learned recently that surprised you?",
+      "kind": "light"
+    },
+    {
+      "id": "d162",
+      "text": "What's a big dream you haven't said out loud much?",
+      "kind": "future"
+    },
+    {
+      "id": "d163",
+      "text": "If you could teleport anywhere for one hour, where would you go?",
+      "kind": "fun"
+    },
+    {
+      "id": "d164",
+      "text": "What's a hidden talent most people don't know you have?",
+      "kind": "light"
+    },
+    {
+      "id": "d165",
+      "text": "What's one thing I could do to make you feel more appreciated?",
+      "kind": "deep"
+    },
+    {
+      "id": "d166",
+      "text": "What's a show you watched obsessively as a teenager?",
+      "kind": "memory"
+    },
+    {
+      "id": "d167",
+      "text": "What's your favorite spot to relax in, wherever you are?",
+      "kind": "light"
+    },
+    {
+      "id": "d168",
+      "text": "What's a time you surprised yourself with your own strength?",
+      "kind": "deep"
+    },
+    {
+      "id": "d169",
+      "text": "What's the first thing you notice when you walk into a new place?",
+      "kind": "light"
+    },
+    {
+      "id": "d170",
+      "text": "What's the silliest thing you'd do if no one would ever find out?",
+      "kind": "fun"
+    },
+    {
+      "id": "d171",
+      "text": "What was your first job, and what did it teach you?",
+      "kind": "memory"
+    },
+    {
+      "id": "d172",
+      "text": "What's something you'd like to stop worrying about?",
+      "kind": "deep"
+    },
+    {
+      "id": "d173",
+      "text": "What's a trend you just don't get?",
+      "kind": "light"
+    },
+    {
+      "id": "d174",
+      "text": "What do you hope people say about us someday?",
+      "kind": "future"
+    },
+    {
+      "id": "d175",
+      "text": "What's your idea of a perfect picnic?",
+      "kind": "light"
+    },
+    {
+      "id": "d176",
+      "text": "Which friendship has meant the most to you, and why?",
+      "kind": "deep"
+    },
+    {
+      "id": "d177",
+      "text": "If you could be famous for one weird skill, what would it be?",
+      "kind": "fun"
+    },
+    {
+      "id": "d178",
+      "text": "What's a celebration from your past that felt magical?",
+      "kind": "memory"
+    },
+    {
+      "id": "d179",
+      "text": "What's a yearly tradition you look forward to?",
+      "kind": "light"
+    },
+    {
+      "id": "d180",
+      "text": "What's a habit of yours you're working on changing?",
+      "kind": "deep"
+    },
+    {
+      "id": "d181",
+      "text": "What's a movie you could quote all day?",
+      "kind": "light"
+    },
+    {
+      "id": "d182",
+      "text": "What's a weekend plan you'd love to make happen this month?",
+      "kind": "future"
+    },
+    {
+      "id": "d183",
+      "text": "What would your signature drink be called?",
+      "kind": "fun"
+    },
+    {
+      "id": "d184",
+      "text": "What's your favorite time of day, and why?",
+      "kind": "light"
+    },
+    {
+      "id": "d185",
+      "text": "What's a question you wish people asked you more often?",
+      "kind": "deep"
+    },
+    {
+      "id": "d186",
+      "text": "What's a tough moment we got through that made us stronger?",
+      "kind": "memory"
+    },
+    {
+      "id": "d187",
+      "text": "What's something that always makes you feel cozy?",
+      "kind": "light"
+    },
+    {
+      "id": "d188",
+      "text": "What do you think you bring out in me?",
+      "kind": "deep"
+    },
+    {
+      "id": "d189",
+      "text": "What's your favorite thing about your friends?",
+      "kind": "light"
+    },
+    {
+      "id": "d190",
+      "text": "If we swapped lives for a day, what would trip you up first?",
+      "kind": "fun"
+    },
+    {
+      "id": "d191",
+      "text": "What's a time I surprised you?",
+      "kind": "memory"
+    },
+    {
+      "id": "d192",
+      "text": "What's a part of your past you've made peace with?",
+      "kind": "deep"
+    },
+    {
+      "id": "d193",
+      "text": "What's an everyday object you think is beautifully designed?",
+      "kind": "light"
+    },
+    {
+      "id": "d194",
+      "text": "What's an event you'd love us to go to together?",
+      "kind": "future"
+    },
+    {
+      "id": "d195",
+      "text": "What's the most useful thing you own?",
+      "kind": "light"
+    },
+    {
+      "id": "d196",
+      "text": "What do you need more of right now, and what do you need less of?",
+      "kind": "deep"
+    },
+    {
+      "id": "d197",
+      "text": "What would your perfect robot helper do for you?",
+      "kind": "fun"
+    },
+    {
+      "id": "d198",
+      "text": "What's an inside joke of ours, and how did it start?",
+      "kind": "memory"
+    },
+    {
+      "id": "d199",
+      "text": "What's a phrase or saying you live by?",
+      "kind": "light"
+    },
+    {
+      "id": "d200",
+      "text": "When do you feel most at peace?",
+      "kind": "deep"
+    },
+    {
+      "id": "d201",
+      "text": "What's a simple pleasure you enjoyed this week?",
+      "kind": "light"
+    },
+    {
+      "id": "d202",
+      "text": "If we had a whole free month, how would you want to spend it?",
+      "kind": "future"
+    },
+    {
+      "id": "d203",
+      "text": "Which era would you time-travel to for a weekend?",
+      "kind": "fun"
+    },
+    {
+      "id": "d204",
+      "text": "What's your favorite sandwich, built exactly how you like it?",
+      "kind": "light"
+    },
+    {
+      "id": "d205",
+      "text": "What does a hard week look like for you on the inside?",
+      "kind": "deep"
+    },
+    {
+      "id": "d206",
+      "text": "What's your earliest memory?",
+      "kind": "memory"
+    },
+    {
+      "id": "d207",
+      "text": "What was the highlight of your day yesterday?",
+      "kind": "light"
+    },
+    {
+      "id": "d208",
+      "text": "How do you recharge when you're running on empty?",
+      "kind": "deep"
+    },
+    {
+      "id": "d209",
+      "text": "What's a small thing you'd like us to do more often?",
+      "kind": "light"
+    },
+    {
+      "id": "d210",
+      "text": "If you were a friendly ghost, where would you hang out?",
+      "kind": "fun"
+    },
+    {
+      "id": "d211",
+      "text": "What's a room from your childhood you can still picture clearly?",
+      "kind": "memory"
+    },
+    {
+      "id": "d212",
+      "text": "What's a quality you hope people remember you for?",
+      "kind": "deep"
+    },
+    {
+      "id": "d213",
+      "text": "What's a show you'd love us to start together?",
+      "kind": "light"
+    },
+    {
+      "id": "d214",
+      "text": "What's a challenge you'd like us to take on as a team?",
+      "kind": "future"
+    },
+    {
+      "id": "d215",
+      "text": "What do you order when someone else is treating you?",
+      "kind": "light"
+    },
+    {
+      "id": "d216",
+      "text": "What's a risk you're glad you took?",
+      "kind": "deep"
+    },
+    {
+      "id": "d217",
+      "text": "If we ran a food truck together, what would be on the menu?",
+      "kind": "fun"
+    },
+    {
+      "id": "d218",
+      "text": "Which friend from your past would you love me to meet?",
+      "kind": "memory"
+    },
+    {
+      "id": "d219",
+      "text": "What's your go-to karaoke song, even if you'd never sing it?",
+      "kind": "light"
+    },
+    {
+      "id": "d220",
+      "text": "Is there a hard conversation between us that you're glad we had?",
+      "kind": "deep"
+    },
+    {
+      "id": "d221",
+      "text": "What's a recipe you'd like to master?",
+      "kind": "light"
+    },
+    {
+      "id": "d222",
+      "text": "What's a version of yourself you're growing toward?",
+      "kind": "future"
+    },
+    {
+      "id": "d223",
+      "text": "What's a movie that would be better with a dog in it?",
+      "kind": "fun"
+    },
+    {
+      "id": "d224",
+      "text": "What's something you're still figuring out about what you want?",
+      "kind": "deep"
+    },
+    {
+      "id": "d225",
+      "text": "What's something you're curious about right now?",
+      "kind": "light"
+    },
+    {
+      "id": "d226",
+      "text": "What's something you did early on with me that you hoped I noticed?",
+      "kind": "memory"
+    },
+    {
+      "id": "d227",
+      "text": "What's your favorite kind of message to get from me?",
+      "kind": "light"
+    },
+    {
+      "id": "d228",
+      "text": "What does a really good apology look like to you?",
+      "kind": "deep"
+    },
+    {
+      "id": "d229",
+      "text": "What's a little adventure we could have this weekend?",
+      "kind": "light"
+    },
+    {
+      "id": "d230",
+      "text": "If you could make one rule everyone had to follow, what would it be?",
+      "kind": "fun"
+    },
+    {
+      "id": "d231",
+      "text": "What's the most spontaneous thing we've done together?",
+      "kind": "memory"
+    },
+    {
+      "id": "d232",
+      "text": "What makes you feel respected?",
+      "kind": "deep"
+    },
+    {
+      "id": "d233",
+      "text": "What's your perfect pizza order?",
+      "kind": "light"
+    },
+    {
+      "id": "d234",
+      "text": "What do you want your next birthday to feel like?",
+      "kind": "future"
+    },
+    {
+      "id": "d235",
+      "text": "What's an account or creator online that always cheers you up?",
+      "kind": "light"
+    },
+    {
+      "id": "d236",
+      "text": "What's something I've changed your mind about?",
+      "kind": "deep"
+    },
+    {
+      "id": "d237",
+      "text": "What's the worst possible name for a pet?",
+      "kind": "fun"
+    },
+    {
+      "id": "d238",
+      "text": "What's a time you felt homesick?",
+      "kind": "memory"
+    },
+    {
+      "id": "d239",
+      "text": "What's a small thing you've noticed about me lately?",
+      "kind": "light"
+    },
+    {
+      "id": "d240",
+      "text": "What's a part of your routine that keeps you steady?",
+      "kind": "deep"
+    },
+    {
+      "id": "d241",
+      "text": "What's your favorite way to start the weekend?",
+      "kind": "light"
+    },
+    {
+      "id": "d242",
+      "text": "What could we start this week that future us would thank us for?",
+      "kind": "future"
+    },
+    {
+      "id": "d243",
+      "text": "Who's someone who believed in you before you believed in yourself?",
+      "kind": "deep"
+    },
+    {
+      "id": "d244",
+      "text": "What's the best thing about where you live right now?",
+      "kind": "light"
+    },
+    {
+      "id": "d245",
+      "text": "If you could step inside any painting or photo, which would it be?",
+      "kind": "fun"
+    },
+    {
+      "id": "d246",
+      "text": "What's a trip from your past that changed you a little?",
+      "kind": "memory"
+    },
+    {
+      "id": "d247",
+      "text": "What's one word that describes your mood today?",
+      "kind": "light"
+    },
+    {
+      "id": "d248",
+      "text": "What do you find most beautiful about people?",
+      "kind": "deep"
+    },
+    {
+      "id": "d249",
+      "text": "What do you wear when you want to feel good?",
+      "kind": "light"
+    },
+    {
+      "id": "d250",
+      "text": "What would your personal mascot be?",
+      "kind": "fun"
+    },
+    {
+      "id": "d251",
+      "text": "What's a goofy thing you believed as a kid?",
+      "kind": "memory"
+    },
+    {
+      "id": "d252",
+      "text": "What's an emotion you find hard to show?",
+      "kind": "deep"
+    },
+    {
+      "id": "d253",
+      "text": "What's an animal you think you'd get along with?",
+      "kind": "light"
+    },
+    {
+      "id": "d254",
+      "text": "What's a book, course or class you'd like to take?",
+      "kind": "future"
+    },
+    {
+      "id": "d255",
+      "text": "How do you like to celebrate your own wins?",
+      "kind": "deep"
+    },
+    {
+      "id": "d256",
+      "text": "What's a place that always feels peaceful to you?",
+      "kind": "light"
+    },
+    {
+      "id": "d257",
+      "text": "If you were an ice cream flavor, what would you be?",
+      "kind": "fun"
+    },
+    {
+      "id": "d258",
+      "text": "What's the best advice someone gave you when you were younger?",
+      "kind": "memory"
+    },
+    {
+      "id": "d259",
+      "text": "What's a guilty-pleasure song you know every word to?",
+      "kind": "light"
+    },
+    {
+      "id": "d260",
+      "text": "What do you like best about who you are right now?",
+      "kind": "deep"
+    },
+    {
+      "id": "d261",
+      "text": "What do you think is the most underrated food?",
+      "kind": "light"
+    },
+    {
+      "id": "d262",
+      "text": "What's something you'd like to have in your life by this time next year?",
+      "kind": "future"
+    },
+    {
+      "id": "d263",
+      "text": "What's a boundary you've learned to set, and what changed after?",
+      "kind": "deep"
+    },
+    {
+      "id": "d264",
+      "text": "What's something you'd like to get better at this year?",
+      "kind": "light"
+    },
+    {
+      "id": "d265",
+      "text": "What would your dream treehouse have inside?",
+      "kind": "fun"
+    },
+    {
+      "id": "d266",
+      "text": "What's a book you read so many times you nearly wore it out?",
+      "kind": "memory"
+    },
+    {
+      "id": "d267",
+      "text": "What's the nicest thing a stranger has done for you?",
+      "kind": "light"
+    },
+    {
+      "id": "d268",
+      "text": "What's something you'd like us to understand better about each other?",
+      "kind": "deep"
+    },
+    {
+      "id": "d269",
+      "text": "What's a movie you think everyone should see once?",
+      "kind": "light"
+    },
+    {
+      "id": "d270",
+      "text": "If you could ask an animal one question, which animal and what question?",
+      "kind": "fun"
+    },
+    {
+      "id": "d271",
+      "text": "What's a memory of us that makes you smile out of nowhere?",
+      "kind": "memory"
+    },
+    {
+      "id": "d272",
+      "text": "What scares you a little about getting closer to someone?",
+      "kind": "deep"
+    },
+    {
+      "id": "d273",
+      "text": "What's your favorite thing to do outside?",
+      "kind": "light"
+    },
+    {
+      "id": "d274",
+      "text": "What kind of old person do you want to be?",
+      "kind": "future"
+    },
+    {
+      "id": "d275",
+      "text": "What's a role you play for others that you'd sometimes like a break from?",
+      "kind": "deep"
+    },
+    {
+      "id": "d276",
+      "text": "What's a little ritual that makes your evenings nicer?",
+      "kind": "light"
+    },
+    {
+      "id": "d277",
+      "text": "If you could add one ridiculous room to any home, what would it be?",
+      "kind": "fun"
+    },
+    {
+      "id": "d278",
+      "text": "What was your favorite toy or game growing up?",
+      "kind": "memory"
+    },
+    {
+      "id": "d279",
+      "text": "What's a city you'd like to spend a long weekend in?",
+      "kind": "light"
+    },
+    {
+      "id": "d280",
+      "text": "What's one thing you've stopped apologizing for?",
+      "kind": "deep"
+    },
+    {
+      "id": "d281",
+      "text": "What's your favorite thing I've cooked, made or picked out?",
+      "kind": "light"
+    },
+    {
+      "id": "d282",
+      "text": "What's a trip you'd want to take just for the food?",
+      "kind": "future"
+    },
+    {
+      "id": "d283",
+      "text": "What's something you learned from the people who raised you?",
+      "kind": "deep"
+    },
+    {
+      "id": "d284",
+      "text": "Which movie villain do you secretly root for?",
+      "kind": "fun"
+    },
+    {
+      "id": "d285",
+      "text": "What's a smell you can't stand?",
+      "kind": "light"
+    },
+    {
+      "id": "d286",
+      "text": "What's a conversation of ours you remember almost word for word?",
+      "kind": "memory"
+    },
+    {
+      "id": "d287",
+      "text": "What's the most relaxing day you can imagine?",
+      "kind": "light"
+    },
+    {
+      "id": "d288",
+      "text": "What would you like more courage for?",
+      "kind": "deep"
+    },
+    {
+      "id": "d289",
+      "text": "If your week were a weather forecast, what would it be?",
+      "kind": "fun"
+    },
+    {
+      "id": "d290",
+      "text": "What's a sport or game you enjoy watching?",
+      "kind": "light"
+    },
+    {
+      "id": "d291",
+      "text": "What's a song from your teens that still gets you?",
+      "kind": "memory"
+    },
+    {
+      "id": "d292",
+      "text": "What's a way you show love that I might miss?",
+      "kind": "deep"
+    },
+    {
+      "id": "d293",
+      "text": "What's an ordinary moment from this week you want to remember?",
+      "kind": "light"
+    },
+    {
+      "id": "d294",
+      "text": "What's one thing you'd like us to save up for?",
+      "kind": "future"
+    },
+    {
+      "id": "d295",
+      "text": "What does rest really mean to you?",
+      "kind": "deep"
+    },
+    {
+      "id": "d296",
+      "text": "What's one thing you always pack, no matter the trip?",
+      "kind": "light"
+    },
+    {
+      "id": "d297",
+      "text": "What talent show act could you pull off with an hour's practice?",
+      "kind": "fun"
+    },
+    {
+      "id": "d298",
+      "text": "When did you first feel like we were a good team?",
+      "kind": "memory"
+    },
+    {
+      "id": "d299",
+      "text": "Who's someone you've been thinking about lately?",
+      "kind": "light"
+    },
+    {
+      "id": "d300",
+      "text": "What's a kindness from someone that changed your week, or your year?",
+      "kind": "deep"
+    },
+    {
+      "id": "d301",
+      "text": "What's an artist or band you'd love to see live with me?",
+      "kind": "light"
+    },
+    {
+      "id": "d302",
+      "text": "What do you hope never changes between us?",
+      "kind": "deep"
+    },
+    {
+      "id": "d303",
+      "text": "What would you name a planet if you discovered one?",
+      "kind": "fun"
+    },
+    {
+      "id": "d304",
+      "text": "What's the first plan we made together that you remember?",
+      "kind": "memory"
+    },
+    {
+      "id": "d305",
+      "text": "What's a bit of good news you heard recently?",
+      "kind": "light"
+    },
+    {
+      "id": "d306",
+      "text": "What does slowing down look like for you in the future?",
+      "kind": "future"
+    },
+    {
+      "id": "d307",
+      "text": "What's a small comfort you'd want on a long flight or bus ride?",
+      "kind": "light"
+    },
+    {
+      "id": "d308",
+      "text": "What's something you've wanted to talk about but haven't found the moment?",
+      "kind": "deep"
+    },
+    {
+      "id": "d309",
+      "text": "If we had a secret handshake, what would it look like?",
+      "kind": "fun"
+    },
+    {
+      "id": "d310",
+      "text": "What's your favorite breakfast?",
+      "kind": "light"
+    },
+    {
+      "id": "d311",
+      "text": "What's a nickname you've had, and where did it come from?",
+      "kind": "memory"
+    },
+    {
+      "id": "d312",
+      "text": "What part of how you spend your days feels most meaningful?",
+      "kind": "deep"
+    },
+    {
+      "id": "d313",
+      "text": "What's something that makes you feel really looked after?",
+      "kind": "light"
+    },
+    {
+      "id": "d314",
+      "text": "What's a project you'd love us to build or make together?",
+      "kind": "future"
+    },
+    {
+      "id": "d315",
+      "text": "How do you handle disappointment, and how can I help when it happens?",
+      "kind": "deep"
+    },
+    {
+      "id": "d316",
+      "text": "What's a small kindness you did for someone recently?",
+      "kind": "light"
+    },
+    {
+      "id": "d317",
+      "text": "Which board game brings out your competitive side?",
+      "kind": "fun"
+    },
+    {
+      "id": "d318",
+      "text": "What's an animal you loved when you were younger?",
+      "kind": "memory"
+    },
+    {
+      "id": "d319",
+      "text": "What's your favorite kind of date when we're both tired?",
+      "kind": "light"
+    },
+    {
+      "id": "d320",
+      "text": "What's been making you feel hopeful lately?",
+      "kind": "deep"
+    },
+    {
+      "id": "d321",
+      "text": "What's a type of music you'd like to get into?",
+      "kind": "light"
+    },
+    {
+      "id": "d322",
+      "text": "What's a sign that you're overwhelmed that I should look out for?",
+      "kind": "deep"
+    },
+    {
+      "id": "d323",
+      "text": "If you were a font, which one would you be?",
+      "kind": "fun"
+    },
+    {
+      "id": "d324",
+      "text": "What's a time you laughed so hard you cried?",
+      "kind": "memory"
+    },
+    {
+      "id": "d325",
+      "text": "What's something you've changed your mind about recently?",
+      "kind": "light"
+    },
+    {
+      "id": "d326",
+      "text": "Where would you love to watch a sunrise or sunset with me?",
+      "kind": "future"
+    },
+    {
+      "id": "d327",
+      "text": "What's a moment you felt really supported by me?",
+      "kind": "deep"
+    },
+    {
+      "id": "d328",
+      "text": "What's a quirky thing you love about your hometown?",
+      "kind": "light"
+    },
+    {
+      "id": "d329",
+      "text": "What's a job you'd be hilariously bad at?",
+      "kind": "fun"
+    },
+    {
+      "id": "d330",
+      "text": "What's the best sound in the world?",
+      "kind": "light"
+    },
+    {
+      "id": "d331",
+      "text": "What's a time you felt you really belonged somewhere?",
+      "kind": "memory"
+    },
+    {
+      "id": "d332",
+      "text": "What's something about yourself you've grown to like?",
+      "kind": "deep"
+    },
+    {
+      "id": "d333",
+      "text": "What do you do when you can't sleep?",
+      "kind": "light"
+    },
+    {
+      "id": "d334",
+      "text": "What's something about next year you're already looking forward to?",
+      "kind": "future"
+    },
+    {
+      "id": "d335",
+      "text": "What's a hope you have for me, just for me?",
+      "kind": "deep"
+    },
+    {
+      "id": "d336",
+      "text": "What's a habit you've picked up that you're happy about?",
+      "kind": "light"
+    },
+    {
+      "id": "d337",
+      "text": "If you could only eat foods of one color for a week, which color?",
+      "kind": "fun"
+    },
+    {
+      "id": "d338",
+      "text": "What's a small tradition we've started without meaning to?",
+      "kind": "memory"
+    },
+    {
+      "id": "d339",
+      "text": "What's a show or film that made you cry, in a good way?",
+      "kind": "light"
+    },
+    {
+      "id": "d340",
+      "text": "What's something you like about how we handle disagreements?",
+      "kind": "deep"
+    },
+    {
+      "id": "d341",
+      "text": "What's a cozy drink you love on a cold day?",
+      "kind": "light"
+    },
+    {
+      "id": "d342",
+      "text": "Who do you go to for advice, and why them?",
+      "kind": "deep"
+    },
+    {
+      "id": "d343",
+      "text": "What would you do with a secret extra hour every day?",
+      "kind": "fun"
+    },
+    {
+      "id": "d344",
+      "text": "What's a time you messed up and it turned out to be a good thing?",
+      "kind": "memory"
+    },
+    {
+      "id": "d345",
+      "text": "What's a photo on your phone you love right now?",
+      "kind": "light"
+    },
+    {
+      "id": "d346",
+      "text": "What part of our future are you most excited about?",
+      "kind": "future"
+    },
+    {
+      "id": "d347",
+      "text": "What does loyalty mean to you?",
+      "kind": "deep"
+    },
+    {
+      "id": "d348",
+      "text": "What's a place you've been meaning to visit but keep putting off?",
+      "kind": "light"
+    },
+    {
+      "id": "d349",
+      "text": "If you could be any age for a week, what age would you pick?",
+      "kind": "fun"
+    },
+    {
+      "id": "d350",
+      "text": "What's a compliment you'd give yourself today?",
+      "kind": "light"
+    },
+    {
+      "id": "d351",
+      "text": "What's a moment in your life you'd love to relive?",
+      "kind": "deep"
+    },
+    {
+      "id": "d352",
+      "text": "What's the first thing about me you told a friend?",
+      "kind": "memory"
+    },
+    {
+      "id": "d353",
+      "text": "What's a small thing that would make tonight a good night?",
+      "kind": "light"
+    },
+    {
+      "id": "d354",
+      "text": "What's a promise you'd like to make to future you?",
+      "kind": "future"
+    },
+    {
+      "id": "d355",
+      "text": "What's a part of growing older you're looking forward to?",
+      "kind": "deep"
+    },
+    {
+      "id": "d356",
+      "text": "What's something you love that's a bit old-fashioned?",
+      "kind": "light"
+    },
+    {
+      "id": "d357",
+      "text": "What's a sport you'd invent?",
+      "kind": "fun"
+    },
+    {
+      "id": "d358",
+      "text": "What's a place you used to go to think?",
+      "kind": "memory"
+    },
+    {
+      "id": "d359",
+      "text": "What's a gesture that makes you feel instantly closer to someone?",
+      "kind": "light"
+    },
+    {
+      "id": "d360",
+      "text": "What always reminds you of what really matters?",
+      "kind": "deep"
+    },
+    {
+      "id": "d361",
+      "text": "What's a part of your day you'd like to share with me more?",
+      "kind": "light"
+    },
+    {
+      "id": "d362",
+      "text": "What do you wish you had more time for, and what gets in the way?",
+      "kind": "deep"
+    },
+    {
+      "id": "d363",
+      "text": "What would your theme park ride be called?",
+      "kind": "fun"
+    },
+    {
+      "id": "d364",
+      "text": "What's a hairstyle or outfit from your past you'd love to bring back?",
+      "kind": "memory"
+    },
+    {
+      "id": "d365",
+      "text": "What's a plant, flower or tree you love?",
+      "kind": "light"
+    },
+    {
+      "id": "d366",
+      "text": "What's something you want us to do before this year ends?",
+      "kind": "future"
+    },
+    {
+      "id": "d367",
+      "text": "What's a way you've been hard on yourself lately?",
+      "kind": "deep"
+    },
+    {
+      "id": "d368",
+      "text": "What's the best thing you've bought for almost no money?",
+      "kind": "light"
+    },
+    {
+      "id": "d369",
+      "text": "If you could have a never-ending supply of one thing, what would it be?",
+      "kind": "fun"
+    },
+    {
+      "id": "d370",
+      "text": "What's a small treat you'd like to give yourself this week?",
+      "kind": "light"
+    },
+    {
+      "id": "d371",
+      "text": "When you picture feeling truly content, what do you see?",
+      "kind": "deep"
+    },
+    {
+      "id": "d372",
+      "text": "What's something you collected as a kid?",
+      "kind": "memory"
+    },
+    {
+      "id": "d373",
+      "text": "What's your favorite way to spend an hour with no plans?",
+      "kind": "light"
+    },
+    {
+      "id": "d374",
+      "text": "How could I support your dreams better?",
+      "kind": "deep"
+    },
+    {
+      "id": "d375",
+      "text": "What would you do with your days if you never had to work again?",
+      "kind": "future"
+    },
+    {
+      "id": "d376",
+      "text": "What's a moment this week when you felt totally relaxed?",
+      "kind": "light"
+    },
+    {
+      "id": "d377",
+      "text": "What's the most dramatic thing you've done over something small?",
+      "kind": "fun"
+    },
+    {
+      "id": "d378",
+      "text": "What's a song or movie you first discovered because of me?",
+      "kind": "memory"
+    },
+    {
+      "id": "d379",
+      "text": "What have you learned about love from watching other people?",
+      "kind": "deep"
+    },
+    {
+      "id": "d380",
+      "text": "Where's a place you could happily sit and people-watch?",
+      "kind": "light"
+    },
+    {
+      "id": "d381",
+      "text": "What's your favorite kind of view?",
+      "kind": "light"
+    },
+    {
+      "id": "d382",
+      "text": "How do you want to feel at the end of an ordinary day?",
+      "kind": "deep"
+    },
+    {
+      "id": "d383",
+      "text": "If we were video game characters, what would our special moves be?",
+      "kind": "fun"
+    },
+    {
+      "id": "d384",
+      "text": "What's a food you hated as a kid but love now?",
+      "kind": "memory"
+    },
+    {
+      "id": "d385",
+      "text": "What's a dish you'd order at any restaurant that has it?",
+      "kind": "light"
+    },
+    {
+      "id": "d386",
+      "text": "What's a tradition from friends or family you'd like to carry forward?",
+      "kind": "future"
+    },
+    {
+      "id": "d387",
+      "text": "What's something you're quietly hoping for?",
+      "kind": "deep"
+    },
+    {
+      "id": "d388",
+      "text": "What's a day trip you never get tired of?",
+      "kind": "light"
+    },
+    {
+      "id": "d389",
+      "text": "If you could be amazing at one style of dance, which would it be?",
+      "kind": "fun"
+    },
+    {
+      "id": "d390",
+      "text": "What's the best thing in your fridge or cupboard right now?",
+      "kind": "light"
+    },
+    {
+      "id": "d391",
+      "text": "What's a choice you made that changed the direction of your life?",
+      "kind": "deep"
+    },
+    {
+      "id": "d392",
+      "text": "What's a time you were completely wrong about me?",
+      "kind": "memory"
+    },
+    {
+      "id": "d393",
+      "text": "What's something you'd love me to ask you about more often?",
+      "kind": "light"
+    },
+    {
+      "id": "d394",
+      "text": "What does being a good partner mean to you?",
+      "kind": "deep"
+    },
+    {
+      "id": "d395",
+      "text": "What's a road trip you'd like to take with me?",
+      "kind": "future"
+    },
+    {
+      "id": "d396",
+      "text": "What's your favorite thing to do on a long drive or train ride?",
+      "kind": "light"
+    },
+    {
+      "id": "d397",
+      "text": "If you could eat one meal for the rest of your life, what would it be?",
+      "kind": "fun"
+    },
+    {
+      "id": "d398",
+      "text": "What was the first thing we ever disagreed about, and who was right?",
+      "kind": "memory"
+    },
+    {
+      "id": "d399",
+      "text": "What's something you've never told anyone that you'd like me to know?",
+      "kind": "deep"
+    },
+    {
+      "id": "d400",
+      "text": "What's a small goal you have for tomorrow?",
+      "kind": "light"
+    }
+  ],
+  "packs": [
+    {
+      "id": "long-distance",
+      "title": "Long distance",
+      "blurb": "For the miles between you and the days until next time.",
+      "questions": [
+        {
+          "id": "ld01",
+          "text": "What's the first thing you want to do when we're together again?"
+        },
+        {
+          "id": "ld02",
+          "text": "What time of day do you miss me most?"
+        },
+        {
+          "id": "ld03",
+          "text": "What's something of mine you'd love to have with you right now?"
+        },
+        {
+          "id": "ld04",
+          "text": "What's a little routine that helps you feel close to me from afar?"
+        },
+        {
+          "id": "ld05",
+          "text": "What do you wish you could show me from your day today?"
+        },
+        {
+          "id": "ld06",
+          "text": "What's the hardest part of being apart for you right now?"
+        },
+        {
+          "id": "ld07",
+          "text": "What's a call or message of ours that really lifted you?"
+        },
+        {
+          "id": "ld08",
+          "text": "What's a place near you that you can't wait to take me?"
+        },
+        {
+          "id": "ld09",
+          "text": "What's a show or movie we could watch at the same time this week?"
+        },
+        {
+          "id": "ld10",
+          "text": "How do you like me to support you when I can't be there?"
+        },
+        {
+          "id": "ld11",
+          "text": "What's a small surprise I could send that would make your week?"
+        },
+        {
+          "id": "ld12",
+          "text": "What's something about the distance that has made us stronger?"
+        },
+        {
+          "id": "ld13",
+          "text": "What do you picture us doing on our next visit?"
+        },
+        {
+          "id": "ld14",
+          "text": "What's a song you'd add to a playlist for our time apart?"
+        },
+        {
+          "id": "ld15",
+          "text": "When do you feel the distance least?"
+        },
+        {
+          "id": "ld16",
+          "text": "What's a meal we could cook at the same time over a video call?"
+        },
+        {
+          "id": "ld17",
+          "text": "What's something you'd like to know about my everyday life there?"
+        },
+        {
+          "id": "ld18",
+          "text": "What's a moment from our last visit you keep replaying?"
+        },
+        {
+          "id": "ld19",
+          "text": "How can we make goodbyes a little easier?"
+        },
+        {
+          "id": "ld20",
+          "text": "What do you picture when you think about us living in the same place?"
+        },
+        {
+          "id": "ld21",
+          "text": "What would you love to find in a letter or note from me?"
+        },
+        {
+          "id": "ld22",
+          "text": "What do you do when you're missing me and can't call?"
+        },
+        {
+          "id": "ld23",
+          "text": "What's the best part of seeing each other again after time apart?"
+        },
+        {
+          "id": "ld24",
+          "text": "What's one thing about our schedules we could make easier?"
+        },
+        {
+          "id": "ld25",
+          "text": "What's a photo you'd love me to take for you this week?"
+        },
+        {
+          "id": "ld26",
+          "text": "What's something new you've tried lately that you want to tell me about?"
+        },
+        {
+          "id": "ld27",
+          "text": "What helps you trust us through the distance?"
+        },
+        {
+          "id": "ld28",
+          "text": "What's a game we could play together from far away?"
+        },
+        {
+          "id": "ld29",
+          "text": "What's a countdown ritual we could make for our next visit?"
+        },
+        {
+          "id": "ld30",
+          "text": "What's one thing you want me to remember every time we say goodbye?"
+        }
+      ]
+    },
+    {
+      "id": "date-night",
+      "title": "Date night",
+      "blurb": "Something to talk about over dinner, a walk or the couch.",
+      "questions": [
+        {
+          "id": "dn01",
+          "text": "What's a date we haven't been on that you'd love to try?"
+        },
+        {
+          "id": "dn02",
+          "text": "What's the best date we've ever had, and what made it great?"
+        },
+        {
+          "id": "dn03",
+          "text": "If tonight could go any way you wanted, what would we do?"
+        },
+        {
+          "id": "dn04",
+          "text": "What's a food we've never tried together that we should?"
+        },
+        {
+          "id": "dn05",
+          "text": "What's a class you'd like us to take together for one evening?"
+        },
+        {
+          "id": "dn06",
+          "text": "What's your idea of a perfect cheap date?"
+        },
+        {
+          "id": "dn07",
+          "text": "What's a date idea that sounds terrible but might be fun?"
+        },
+        {
+          "id": "dn08",
+          "text": "Dinner out or a night in, and what would make it special?"
+        },
+        {
+          "id": "dn09",
+          "text": "Where would you love us to go for a drink, coffee or dessert?"
+        },
+        {
+          "id": "dn10",
+          "text": "What's a place we always walk past but have never gone into?"
+        },
+        {
+          "id": "dn11",
+          "text": "What's something you'd love me to plan as a surprise?"
+        },
+        {
+          "id": "dn12",
+          "text": "What's an outdoor date you'd enjoy in any weather?"
+        },
+        {
+          "id": "dn13",
+          "text": "What's a question you've always wanted to ask me but haven't?"
+        },
+        {
+          "id": "dn14",
+          "text": "What's a movie you'd want to watch with me for the first time?"
+        },
+        {
+          "id": "dn15",
+          "text": "What's a tiny detail that makes a date feel romantic to you?"
+        },
+        {
+          "id": "dn16",
+          "text": "What's a date from a movie or book you'd like to recreate?"
+        },
+        {
+          "id": "dn17",
+          "text": "What's a game we could play over dinner tonight?"
+        },
+        {
+          "id": "dn18",
+          "text": "What's something we used to do on dates that we should bring back?"
+        },
+        {
+          "id": "dn19",
+          "text": "What's a dessert you'd share with me, and one you wouldn't?"
+        },
+        {
+          "id": "dn20",
+          "text": "What's a night-sky or stargazing date you'd like to try?"
+        },
+        {
+          "id": "dn21",
+          "text": "What's a museum, gallery or show you'd love to see with me?"
+        },
+        {
+          "id": "dn22",
+          "text": "What's the most fun way we could get a bit lost together?"
+        },
+        {
+          "id": "dn23",
+          "text": "What's a cooking project we could tackle in one evening?"
+        },
+        {
+          "id": "dn24",
+          "text": "What would a whole day of yes look like, saying yes to every idea?"
+        },
+        {
+          "id": "dn25",
+          "text": "What's a date that would let you show me something you love?"
+        },
+        {
+          "id": "dn26",
+          "text": "What's a place you'd want to dress up for?"
+        },
+        {
+          "id": "dn27",
+          "text": "What's a hobby of mine you'd like to try for a night?"
+        },
+        {
+          "id": "dn28",
+          "text": "What's the best way to end a date, in your opinion?"
+        },
+        {
+          "id": "dn29",
+          "text": "What's a dance you'd like to learn with me?"
+        },
+        {
+          "id": "dn30",
+          "text": "What's a date we could do with zero planning tonight?"
+        }
+      ]
+    },
+    {
+      "id": "money-talk",
+      "title": "Money, honestly",
+      "blurb": "Easygoing money questions, no spreadsheets required.",
+      "questions": [
+        {
+          "id": "mt01",
+          "text": "What did money feel like in the home you grew up in?"
+        },
+        {
+          "id": "mt02",
+          "text": "What's something you spend on that always feels worth it?"
+        },
+        {
+          "id": "mt03",
+          "text": "What's a purchase you regret, and what did it teach you?"
+        },
+        {
+          "id": "mt04",
+          "text": "Are you more of a saver or a spender, and has that changed?"
+        },
+        {
+          "id": "mt05",
+          "text": "What's a money habit you'd like to build this year?"
+        },
+        {
+          "id": "mt06",
+          "text": "What does feeling financially safe mean to you?"
+        },
+        {
+          "id": "mt07",
+          "text": "What's something you're saving for, big or small?"
+        },
+        {
+          "id": "mt08",
+          "text": "How do you feel about splitting costs when we do things together?"
+        },
+        {
+          "id": "mt09",
+          "text": "What's a treat you buy yourself after a tough week?"
+        },
+        {
+          "id": "mt10",
+          "text": "What's something you'd never spend much money on?"
+        },
+        {
+          "id": "mt11",
+          "text": "Do you like to talk about money little and often, or rarely and properly?"
+        },
+        {
+          "id": "mt12",
+          "text": "What's one money topic you'd like us to understand better about each other?"
+        },
+        {
+          "id": "mt13",
+          "text": "What would you do first with an unexpected windfall?"
+        },
+        {
+          "id": "mt14",
+          "text": "What's an experience you'd happily spend more on than a thing?"
+        },
+        {
+          "id": "mt15",
+          "text": "How do you feel about lending money to friends or family?"
+        },
+        {
+          "id": "mt16",
+          "text": "What's the best money advice you've ever been given?"
+        },
+        {
+          "id": "mt17",
+          "text": "What does being generous with money mean to you?"
+        },
+        {
+          "id": "mt18",
+          "text": "What's something you think is overpriced but buy anyway?"
+        },
+        {
+          "id": "mt19",
+          "text": "How would you like us to handle gifts for each other?"
+        },
+        {
+          "id": "mt20",
+          "text": "What's a money decision you're proud of?"
+        },
+        {
+          "id": "mt21",
+          "text": "What makes you anxious about money, if anything?"
+        },
+        {
+          "id": "mt22",
+          "text": "What's a free thing that makes you really happy?"
+        },
+        {
+          "id": "mt23",
+          "text": "How do you decide when something is worth the money?"
+        },
+        {
+          "id": "mt24",
+          "text": "What's one way we could support each other's money goals?"
+        },
+        {
+          "id": "mt25",
+          "text": "What's a budget-friendly date you'd honestly enjoy?"
+        },
+        {
+          "id": "mt26",
+          "text": "Do you prefer planning your spending ahead or going with the flow?"
+        },
+        {
+          "id": "mt27",
+          "text": "What's something you'd like to learn about managing money?"
+        },
+        {
+          "id": "mt28",
+          "text": "In one sentence, what would having enough money look like for you?"
+        },
+        {
+          "id": "mt29",
+          "text": "What's one thing about money you wish you'd learned younger?"
+        },
+        {
+          "id": "mt30",
+          "text": "How do you want money to feel in your life five years from now?"
+        }
+      ]
+    },
+    {
+      "id": "future-us",
+      "title": "Future us",
+      "blurb": "Dream a little, plan a little, together.",
+      "questions": [
+        {
+          "id": "fu01",
+          "text": "Where do you picture us in ten years?"
+        },
+        {
+          "id": "fu02",
+          "text": "What's a part of our life now you hope we never lose?"
+        },
+        {
+          "id": "fu03",
+          "text": "What's a trip you'd want to save for over a few years?"
+        },
+        {
+          "id": "fu04",
+          "text": "How do you want our weekends to feel a year from now?"
+        },
+        {
+          "id": "fu05",
+          "text": "What's a big decision you can see coming for us?"
+        },
+        {
+          "id": "fu06",
+          "text": "What's one thing you'd want a future home to have, wherever it is?"
+        },
+        {
+          "id": "fu07",
+          "text": "What does a good balance between everything else and us look like to you?"
+        },
+        {
+          "id": "fu08",
+          "text": "What's a goal you'd like us to reach by the end of next year?"
+        },
+        {
+          "id": "fu09",
+          "text": "What's something you hope we'll be better at in five years?"
+        },
+        {
+          "id": "fu10",
+          "text": "How do you imagine us getting through a really hard year?"
+        },
+        {
+          "id": "fu11",
+          "text": "What do you want to keep doing on your own, even as we grow together?"
+        },
+        {
+          "id": "fu12",
+          "text": "What's a wild idea for our future you'd love to at least consider?"
+        },
+        {
+          "id": "fu13",
+          "text": "What role would you like friends to play in our future?"
+        },
+        {
+          "id": "fu14",
+          "text": "What's a place you'd want to visit every year?"
+        },
+        {
+          "id": "fu15",
+          "text": "What's a new chapter you're curious about for us?"
+        },
+        {
+          "id": "fu16",
+          "text": "Which upcoming milestone are you most looking forward to?"
+        },
+        {
+          "id": "fu17",
+          "text": "How would you like us to make big decisions together?"
+        },
+        {
+          "id": "fu18",
+          "text": "What would a perfect anniversary look like ten years from now?"
+        },
+        {
+          "id": "fu19",
+          "text": "What's a fear about the future you'd like us to face together?"
+        },
+        {
+          "id": "fu20",
+          "text": "What's a hobby you can see us taking up later in life?"
+        },
+        {
+          "id": "fu21",
+          "text": "What's a way we could give back together someday?"
+        },
+        {
+          "id": "fu22",
+          "text": "What would our life look like if we slowed down a lot?"
+        },
+        {
+          "id": "fu23",
+          "text": "What's a change you're hoping to make in your life, with me there for it?"
+        },
+        {
+          "id": "fu24",
+          "text": "What's a question about our future you've been wondering about?"
+        },
+        {
+          "id": "fu25",
+          "text": "How do you see family, however we define it, fitting into our future?"
+        },
+        {
+          "id": "fu26",
+          "text": "What's a skill that future us will be glad we learned now?"
+        },
+        {
+          "id": "fu27",
+          "text": "What do you imagine our mornings looking like someday?"
+        },
+        {
+          "id": "fu28",
+          "text": "What would you like to be proud of us for in twenty years?"
+        },
+        {
+          "id": "fu29",
+          "text": "What's one thing we could do this month to move toward the future we want?"
+        },
+        {
+          "id": "fu30",
+          "text": "What's an everyday moment of ours you'd want to bottle up and keep?"
+        }
+      ]
+    },
+    {
+      "id": "childhood",
+      "title": "Before we met",
+      "blurb": "The people, places and stories that came before us.",
+      "questions": [
+        {
+          "id": "ch01",
+          "text": "What was the view from your window as a kid?"
+        },
+        {
+          "id": "ch02",
+          "text": "Who was your best friend as a kid, and what did you get up to?"
+        },
+        {
+          "id": "ch03",
+          "text": "What did a typical weeknight dinner look like when you were young?"
+        },
+        {
+          "id": "ch04",
+          "text": "What were you scared of when you were little?"
+        },
+        {
+          "id": "ch05",
+          "text": "What's a harmless rule you used to break growing up?"
+        },
+        {
+          "id": "ch06",
+          "text": "What's a saying or phrase you heard all the time growing up?"
+        },
+        {
+          "id": "ch07",
+          "text": "What was your first crush like?"
+        },
+        {
+          "id": "ch08",
+          "text": "What did school holidays usually look like for you?"
+        },
+        {
+          "id": "ch09",
+          "text": "Which adult did you look up to most as a kid?"
+        },
+        {
+          "id": "ch10",
+          "text": "What music was always playing around you growing up?"
+        },
+        {
+          "id": "ch11",
+          "text": "What was your favorite subject in school, and your least favorite?"
+        },
+        {
+          "id": "ch12",
+          "text": "What's a rule from growing up you swore you'd never follow as an adult?"
+        },
+        {
+          "id": "ch13",
+          "text": "What were you like at thirteen?"
+        },
+        {
+          "id": "ch14",
+          "text": "What's a hobby you had as a kid that you miss?"
+        },
+        {
+          "id": "ch15",
+          "text": "What's a time you felt really proud as a kid?"
+        },
+        {
+          "id": "ch16",
+          "text": "What did you think adults did all day?"
+        },
+        {
+          "id": "ch17",
+          "text": "What's a trend from your teen years you fully committed to?"
+        },
+        {
+          "id": "ch18",
+          "text": "What's a place from your childhood you'd love to show me?"
+        },
+        {
+          "id": "ch19",
+          "text": "What was a big family get-together like when you were young?"
+        },
+        {
+          "id": "ch20",
+          "text": "Who read to you or told you stories as a kid, and what were they like?"
+        },
+        {
+          "id": "ch21",
+          "text": "What did you want to be when you grew up, and why?"
+        },
+        {
+          "id": "ch22",
+          "text": "What's a moment from your teens you'd love a do-over on?"
+        },
+        {
+          "id": "ch23",
+          "text": "What was the first thing you saved up to buy?"
+        },
+        {
+          "id": "ch24",
+          "text": "What was your neighborhood like when you were growing up?"
+        },
+        {
+          "id": "ch25",
+          "text": "Who was the funniest person in your life growing up?"
+        },
+        {
+          "id": "ch26",
+          "text": "What's a family habit you've kept, and one you've happily dropped?"
+        },
+        {
+          "id": "ch27",
+          "text": "What's something about your younger self you're proud of?"
+        },
+        {
+          "id": "ch28",
+          "text": "What's a cartoon or kids' show you'd still happily watch?"
+        },
+        {
+          "id": "ch29",
+          "text": "How do you think kid-you would feel about the life you have now?"
+        },
+        {
+          "id": "ch30",
+          "text": "What were you like the year before we met?"
+        }
+      ]
+    },
+    {
+      "id": "would-you-rather",
+      "title": "Would you rather",
+      "blurb": "Quick picks with surprisingly revealing answers.",
+      "questions": [
+        {
+          "id": "wr01",
+          "text": "Would you rather have breakfast for dinner or dinner for breakfast?"
+        },
+        {
+          "id": "wr02",
+          "text": "Would you rather take a beach trip or a mountain trip with me?"
+        },
+        {
+          "id": "wr03",
+          "text": "Would you rather always be ten minutes early or ten minutes late?"
+        },
+        {
+          "id": "wr04",
+          "text": "Would you rather have a cozy night in or a spontaneous night out?"
+        },
+        {
+          "id": "wr05",
+          "text": "Would you rather know the future or be able to change the past?"
+        },
+        {
+          "id": "wr06",
+          "text": "Would you rather live in a busy city or the quiet countryside?"
+        },
+        {
+          "id": "wr07",
+          "text": "Would you rather read my mind for a day or have me read yours?"
+        },
+        {
+          "id": "wr08",
+          "text": "Would you rather cross a country by train or an ocean by boat?"
+        },
+        {
+          "id": "wr09",
+          "text": "Would you rather have a personal chef or a personal driver?"
+        },
+        {
+          "id": "wr10",
+          "text": "Would you rather relive our best day so far or skip ahead ten years for one day?"
+        },
+        {
+          "id": "wr11",
+          "text": "Would you rather give up music or give up movies for a year?"
+        },
+        {
+          "id": "wr12",
+          "text": "Would you rather plan every detail of a trip or wing it?"
+        },
+        {
+          "id": "wr13",
+          "text": "Would you rather be able to talk to animals or speak every language?"
+        },
+        {
+          "id": "wr14",
+          "text": "Would you rather have a long weekend every week or a month off every year?"
+        },
+        {
+          "id": "wr15",
+          "text": "Would you rather cook together or have someone cook for us?"
+        },
+        {
+          "id": "wr16",
+          "text": "Would you rather get a handwritten letter or a surprise visit?"
+        },
+        {
+          "id": "wr17",
+          "text": "Would you rather explore outer space or the deep ocean?"
+        },
+        {
+          "id": "wr18",
+          "text": "Would you rather have endless sunny days or endless snow days?"
+        },
+        {
+          "id": "wr19",
+          "text": "Would you rather always know the perfect thing to say or the perfect gift to give?"
+        },
+        {
+          "id": "wr20",
+          "text": "Would you rather spend a day in a giant library or a giant theme park?"
+        },
+        {
+          "id": "wr21",
+          "text": "Would you rather have a tiny pet dragon or a giant friendly cat?"
+        },
+        {
+          "id": "wr22",
+          "text": "Would you rather be famous for your cooking or your singing?"
+        },
+        {
+          "id": "wr23",
+          "text": "Would you rather go back to a favorite place or somewhere totally new?"
+        },
+        {
+          "id": "wr24",
+          "text": "Would you rather slow dance in the kitchen or dance wildly at a party?"
+        },
+        {
+          "id": "wr25",
+          "text": "Would you rather have unlimited free flights or unlimited free meals out?"
+        },
+        {
+          "id": "wr26",
+          "text": "Would you rather win an argument or end it with a laugh?"
+        },
+        {
+          "id": "wr27",
+          "text": "Would you rather watch the sunrise or stay up for the stars?"
+        },
+        {
+          "id": "wr28",
+          "text": "Would you rather spend a rainy day under a blanket with books or out splashing in it?"
+        },
+        {
+          "id": "wr29",
+          "text": "Would you rather be the funny one or the wise one in a movie about us?"
+        },
+        {
+          "id": "wr30",
+          "text": "Would you rather redo your last birthday or plan your next one with no limits?"
+        }
+      ]
+    },
+    {
+      "id": "love-languages",
+      "title": "How we love",
+      "blurb": "The small ways we give and get love, and how to do more.",
+      "questions": [
+        {
+          "id": "ll01",
+          "text": "What's something I do that makes you feel loved without a word?"
+        },
+        {
+          "id": "ll02",
+          "text": "Which means more to you: hearing \"I love you\" or being shown it?"
+        },
+        {
+          "id": "ll03",
+          "text": "What kind of affection, like a hug or holding hands, comforts you most?"
+        },
+        {
+          "id": "ll04",
+          "text": "What words from me mean the most to you?"
+        },
+        {
+          "id": "ll05",
+          "text": "What's a small act of help that would lighten your week?"
+        },
+        {
+          "id": "ll06",
+          "text": "How do you feel about gifts: big deal, small deal or no deal?"
+        },
+        {
+          "id": "ll07",
+          "text": "What does quality time with me look like to you?"
+        },
+        {
+          "id": "ll08",
+          "text": "How do you most like to show love to people?"
+        },
+        {
+          "id": "ll09",
+          "text": "How did the people who raised you show love?"
+        },
+        {
+          "id": "ll10",
+          "text": "What's a way I show love that you've only noticed recently?"
+        },
+        {
+          "id": "ll11",
+          "text": "When do you most need reassurance from me?"
+        },
+        {
+          "id": "ll12",
+          "text": "What's a compliment from me that's stayed with you?"
+        },
+        {
+          "id": "ll13",
+          "text": "What's a gesture that means love to you but might seem small to others?"
+        },
+        {
+          "id": "ll14",
+          "text": "How do you like to be cared for when you're sick?"
+        },
+        {
+          "id": "ll15",
+          "text": "What's something you wish I'd notice more?"
+        },
+        {
+          "id": "ll16",
+          "text": "How can I tell when you're feeling disconnected from me?"
+        },
+        {
+          "id": "ll17",
+          "text": "What's a way of showing love that doesn't come naturally to you?"
+        },
+        {
+          "id": "ll18",
+          "text": "What's your favorite way for us to reconnect after a busy day?"
+        },
+        {
+          "id": "ll19",
+          "text": "Do you prefer being surprised or knowing what's coming?"
+        },
+        {
+          "id": "ll20",
+          "text": "What's a texting habit that makes you feel close to me, or far away?"
+        },
+        {
+          "id": "ll21",
+          "text": "What's a way of showing love you'd like to get better at?"
+        },
+        {
+          "id": "ll22",
+          "text": "What's the most thoughtful thing anyone has done for you?"
+        },
+        {
+          "id": "ll23",
+          "text": "How do you like to be greeted after time apart?"
+        },
+        {
+          "id": "ll24",
+          "text": "What could I do more of this month to make you feel loved?"
+        },
+        {
+          "id": "ll25",
+          "text": "What's a sentence you'd love to hear from me more often?"
+        },
+        {
+          "id": "ll26",
+          "text": "What's a habit of mine that quietly makes your life easier?"
+        },
+        {
+          "id": "ll27",
+          "text": "How do you feel loved when we're both busy?"
+        },
+        {
+          "id": "ll28",
+          "text": "What does feeling chosen by someone mean to you?"
+        },
+        {
+          "id": "ll29",
+          "text": "How would you like us to celebrate each other more?"
+        },
+        {
+          "id": "ll30",
+          "text": "What little ritual could become our way of saying \"I'm here\"?"
+        }
+      ]
+    },
+    {
+      "id": "hard-talks",
+      "title": "The harder ones",
+      "blurb": "Gentle questions for the things that matter most.",
+      "questions": [
+        {
+          "id": "ht01",
+          "text": "What's one thing we could do to disagree more kindly?"
+        },
+        {
+          "id": "ht02",
+          "text": "When we disagree, what helps you feel heard?"
+        },
+        {
+          "id": "ht03",
+          "text": "Is there something you've held back because you didn't want to upset me?"
+        },
+        {
+          "id": "ht04",
+          "text": "Is there a habit of mine you'd like us to talk about, gently?"
+        },
+        {
+          "id": "ht05",
+          "text": "How do you like to make up after a tough moment?"
+        },
+        {
+          "id": "ht06",
+          "text": "What do you need from me when you're not ready to talk yet?"
+        },
+        {
+          "id": "ht07",
+          "text": "Is there an old hurt that still comes up for you sometimes?"
+        },
+        {
+          "id": "ht08",
+          "text": "Is there a worry about us you'd like to say out loud?"
+        },
+        {
+          "id": "ht09",
+          "text": "What does a fair split of effort between us look like to you right now?"
+        },
+        {
+          "id": "ht10",
+          "text": "What's something I could understand better about how you feel?"
+        },
+        {
+          "id": "ht11",
+          "text": "Is there something I did that hurt you that I might not know about?"
+        },
+        {
+          "id": "ht12",
+          "text": "Is there a pattern between us you'd like to change?"
+        },
+        {
+          "id": "ht13",
+          "text": "How can I tell when you need space versus closeness?"
+        },
+        {
+          "id": "ht14",
+          "text": "When do you feel least connected to me?"
+        },
+        {
+          "id": "ht15",
+          "text": "Is there a promise we've made that's been hard to keep?"
+        },
+        {
+          "id": "ht16",
+          "text": "What's a topic you'd like us to get better at talking about?"
+        },
+        {
+          "id": "ht17",
+          "text": "How do stressful weeks change the way we treat each other?"
+        },
+        {
+          "id": "ht18",
+          "text": "What's something you need that you've been nervous to ask for?"
+        },
+        {
+          "id": "ht19",
+          "text": "How could I show up better when things are hard for you?"
+        },
+        {
+          "id": "ht20",
+          "text": "How do you want us to handle it when we see things very differently?"
+        },
+        {
+          "id": "ht21",
+          "text": "What would you want us to try if we ever felt stuck?"
+        },
+        {
+          "id": "ht22",
+          "text": "What from your past affects how you react to conflict?"
+        },
+        {
+          "id": "ht23",
+          "text": "What's a word or tone that makes you shut down in an argument?"
+        },
+        {
+          "id": "ht24",
+          "text": "What's an expectation you have of me that we've never really discussed?"
+        },
+        {
+          "id": "ht25",
+          "text": "How do you feel about the time we spend together right now?"
+        },
+        {
+          "id": "ht26",
+          "text": "What's a hard thing you'd like us to face together this year?"
+        },
+        {
+          "id": "ht27",
+          "text": "Is there something you'd like us to forgive and move on from?"
+        },
+        {
+          "id": "ht28",
+          "text": "What do you love about how we handle hard moments?"
+        },
+        {
+          "id": "ht29",
+          "text": "What would help you feel more secure with me?"
+        },
+        {
+          "id": "ht30",
+          "text": "What's one small change that would make a big difference for us?"
+        }
+      ]
+    },
+    {
+      "id": "gratitude",
+      "title": "Thank you for",
+      "blurb": "Say the thank-yous that usually go unsaid.",
+      "questions": [
+        {
+          "id": "gr01",
+          "text": "What's something I did this week that you're thankful for?"
+        },
+        {
+          "id": "gr02",
+          "text": "What's a way I've helped you grow that you're grateful for?"
+        },
+        {
+          "id": "gr03",
+          "text": "What's something about me you're glad hasn't changed?"
+        },
+        {
+          "id": "gr04",
+          "text": "What's a hard time I helped you through?"
+        },
+        {
+          "id": "gr05",
+          "text": "What's an errand or task I took on that you'd like to thank me for?"
+        },
+        {
+          "id": "gr06",
+          "text": "What's a quality of mine you're grateful for?"
+        },
+        {
+          "id": "gr07",
+          "text": "Who in your life are you most thankful for right now, besides me?"
+        },
+        {
+          "id": "gr08",
+          "text": "What's a memory of us you're grateful to have?"
+        },
+        {
+          "id": "gr09",
+          "text": "What's something you're thankful you learned from me?"
+        },
+        {
+          "id": "gr10",
+          "text": "What's a moment you felt lucky to be with me?"
+        },
+        {
+          "id": "gr11",
+          "text": "What's something I gave up for us that you noticed?"
+        },
+        {
+          "id": "gr12",
+          "text": "What's something about us you never take for granted?"
+        },
+        {
+          "id": "gr13",
+          "text": "What's a piece of yourself you're grateful I accept?"
+        },
+        {
+          "id": "gr14",
+          "text": "What's a time I made you feel brave?"
+        },
+        {
+          "id": "gr15",
+          "text": "What's something I said that you really needed to hear?"
+        },
+        {
+          "id": "gr16",
+          "text": "What's a part of your life that's better because of us?"
+        },
+        {
+          "id": "gr17",
+          "text": "What's a gift from me you still treasure, big or small?"
+        },
+        {
+          "id": "gr18",
+          "text": "What's a way I've made the people you love feel welcome?"
+        },
+        {
+          "id": "gr19",
+          "text": "What's something you're grateful for about today?"
+        },
+        {
+          "id": "gr20",
+          "text": "What's a time I cheered you up when you needed it most?"
+        },
+        {
+          "id": "gr21",
+          "text": "What's a strength of mine you lean on?"
+        },
+        {
+          "id": "gr22",
+          "text": "What's a decision I made that you're glad about?"
+        },
+        {
+          "id": "gr23",
+          "text": "What's something you want to thank me for that you've never said?"
+        },
+        {
+          "id": "gr24",
+          "text": "What's a little surprise from me that you still think about?"
+        },
+        {
+          "id": "gr25",
+          "text": "How have I made your days easier lately?"
+        },
+        {
+          "id": "gr26",
+          "text": "What's something you're grateful for about your own growth this year?"
+        },
+        {
+          "id": "gr27",
+          "text": "What's a time I believed in you when it counted?"
+        },
+        {
+          "id": "gr28",
+          "text": "What's a habit we share that you're thankful for?"
+        },
+        {
+          "id": "gr29",
+          "text": "Who's a person you'd like to thank today, and for what?"
+        },
+        {
+          "id": "gr30",
+          "text": "What would you write in a thank-you note to me right now?"
+        }
+      ]
+    },
+    {
+      "id": "flirty",
+      "title": "Flirty",
+      "blurb": "Playful, sweet and just a little bit cheeky.",
+      "questions": [
+        {
+          "id": "fl01",
+          "text": "What was the moment you first thought I was cute?"
+        },
+        {
+          "id": "fl02",
+          "text": "What outfit of mine is your favorite?"
+        },
+        {
+          "id": "fl03",
+          "text": "What's a look I give you that you can't resist?"
+        },
+        {
+          "id": "fl04",
+          "text": "What's the most romantic spot you can imagine for a kiss?"
+        },
+        {
+          "id": "fl05",
+          "text": "What's a nickname you'd secretly love me to call you?"
+        },
+        {
+          "id": "fl06",
+          "text": "What's something I do that you find really attractive?"
+        },
+        {
+          "id": "fl07",
+          "text": "What do you love most about my smile?"
+        },
+        {
+          "id": "fl08",
+          "text": "If you were writing me a love letter, how would it start?"
+        },
+        {
+          "id": "fl09",
+          "text": "When was a moment you couldn't stop looking at me?"
+        },
+        {
+          "id": "fl10",
+          "text": "What's the most romantic thing you can picture us doing this month?"
+        },
+        {
+          "id": "fl11",
+          "text": "What's a compliment you've been saving up for me?"
+        },
+        {
+          "id": "fl12",
+          "text": "What would our perfect slow dance song be?"
+        },
+        {
+          "id": "fl13",
+          "text": "What's a flirty message you'd love to get from me today?"
+        },
+        {
+          "id": "fl14",
+          "text": "What's your favorite way to hold hands with me?"
+        },
+        {
+          "id": "fl15",
+          "text": "What kind of date would make you blush?"
+        },
+        {
+          "id": "fl16",
+          "text": "If we met for the first time tonight, what would you say to me?"
+        },
+        {
+          "id": "fl17",
+          "text": "What's my most charming habit?"
+        },
+        {
+          "id": "fl18",
+          "text": "What's the sweetest thing you'd whisper to me in a crowded room?"
+        },
+        {
+          "id": "fl19",
+          "text": "What surprise would totally sweep you off your feet?"
+        },
+        {
+          "id": "fl20",
+          "text": "Which movie couple are we most like at our most romantic?"
+        },
+        {
+          "id": "fl21",
+          "text": "What's the best kiss we've had, and what made it great?"
+        },
+        {
+          "id": "fl22",
+          "text": "What's a pickup line that would actually work on you?"
+        },
+        {
+          "id": "fl23",
+          "text": "What's a little thing I do that gives you butterflies?"
+        },
+        {
+          "id": "fl24",
+          "text": "What's a romantic ritual you'd like us to start?"
+        },
+        {
+          "id": "fl25",
+          "text": "If you planned a whole day just to spoil me, what would we do?"
+        },
+        {
+          "id": "fl26",
+          "text": "What do you like about my voice?"
+        },
+        {
+          "id": "fl27",
+          "text": "What would you write on a secret note to leave for me?"
+        },
+        {
+          "id": "fl28",
+          "text": "When did you want to kiss me but didn't?"
+        },
+        {
+          "id": "fl29",
+          "text": "What would turn an ordinary evening into a romantic one?"
+        },
+        {
+          "id": "fl30",
+          "text": "What do you love about the way we flirt with each other?"
+        }
+      ]
+    }
+  ]
+}
