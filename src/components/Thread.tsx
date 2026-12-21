@@ -1,3 +1,4 @@
+import { friendly } from '../ui/errors';
 import React, { useEffect, useRef, useState } from 'react';
 import { Animated, Easing, Pressable, StyleSheet, TextInput, View } from 'react-native';
 import type { ThreadView } from '../../shared/types';
@@ -73,7 +74,7 @@ export function Composer({ onSubmit, testID = 'composer', placeholder = 'Write y
     if (!text.trim() || busy) return;
     setBusy(true);
     setError(null);
-    try { await onSubmit(text); setText(''); } catch (e) { setError((e as Error).message); } finally { setBusy(false); }
+    try { await onSubmit(text); setText(''); } catch (e) { setError(friendly(e)); } finally { setBusy(false); }
   };
   return (
     <View>

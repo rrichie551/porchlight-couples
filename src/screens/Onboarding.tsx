@@ -1,3 +1,4 @@
+import { friendly } from '../ui/errors';
 import React, { useState } from 'react';
 import { StyleSheet, TextInput, useWindowDimensions, View } from 'react-native';
 import { useApp } from '../state/AppContext';
@@ -53,7 +54,7 @@ export function NameStep({ then }: { then?: 'join' }) {
     try {
       await signup(name);
       replace(then === 'join' ? { name: 'join' } : { name: 'invite' });
-    } catch (e) { setError((e as Error).message); setBusy(false); }
+    } catch (e) { setError(friendly(e)); setBusy(false); }
   };
   return (
       <Screen testID="name-step" footer={<Button testID="name-continue" title="Continue" onPress={go} busy={busy} disabled={!name.trim()} />}>
@@ -107,7 +108,7 @@ export function JoinScreen() {
     if (clean.length !== 6) return;
     setBusy(true);
     setError(null);
-    try { await join(clean); replace({ name: 'home', tab: 'today' }); } catch (e) { setError((e as Error).message); setBusy(false); }
+    try { await join(clean); replace({ name: 'home', tab: 'today' }); } catch (e) { setError(friendly(e)); setBusy(false); }
   };
   const canGoBack = !!state; // signed up already
   return (

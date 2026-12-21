@@ -1,3 +1,4 @@
+import { friendly } from '../ui/errors';
 import React, { useEffect, useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 import { ApiError, type ThreadView } from '../../shared/types';
@@ -57,7 +58,7 @@ export function ThreadScreen({ threadKey }: { threadKey: string }) {
   const [error, setError] = useState<string | null>(null);
   useEffect(() => {
     api.thread(threadKey).then(setT).catch((e) => {
-      if (e instanceof ApiError && e.code === 'plus_required') { back(); openPaywall('thread'); } else setError((e as Error).message);
+      if (e instanceof ApiError && e.code === 'plus_required') { back(); openPaywall('thread'); } else setError(friendly(e));
     });
   }, [api, threadKey]); // eslint-disable-line react-hooks/exhaustive-deps
   // Keep a waiting thread fresh while it's open.

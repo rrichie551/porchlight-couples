@@ -1,3 +1,4 @@
+import { friendly } from '../ui/errors';
 import React, { useEffect, useState } from 'react';
 import { ActivityIndicator, Platform, Share, StyleSheet, View } from 'react-native';
 import * as Clipboard from 'expo-clipboard';
@@ -12,7 +13,7 @@ export function useInviteCode() {
   const [error, setError] = useState<string | null>(null);
   useEffect(() => {
     if (code || !state || state.partner) return;
-    api.invite().then(setCode).catch((e) => setError((e as Error).message));
+    api.invite().then(setCode).catch((e) => setError(friendly(e)));
   }, [api, code, state]);
   return { code, error };
 }
