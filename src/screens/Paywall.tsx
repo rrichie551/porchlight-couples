@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { Linking, Platform, Pressable, StyleSheet, View } from 'react-native';
+import { Linking, Platform, Pressable, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { PACK_QUESTION_COUNT, PACKS } from '../../shared/library';
 import { useApp } from '../state/AppContext';
 import { links } from '../config/links';
@@ -37,6 +37,7 @@ export default function Paywall(_props: { source: string }) {
   const partner = state?.partner?.name;
   const weekly = plans.find((p) => p.kind === 'weekly');
   const annual = plans.find((p) => p.kind === 'annual');
+  const short = useWindowDimensions().height < 720;
   const saving = weekly && annual ? Math.round((1 - annual.priceValue / (weekly.priceValue * 52)) * 100) : 0;
 
   const benefits: [IconName, string, string][] = [
@@ -75,12 +76,7 @@ export default function Paywall(_props: { source: string }) {
   }
 
   return (
-    <Screen testID="paywall" footer={
-      <View>
-        <Button testID="paywall-buy" title={selected?.trialDays ? 'Start my free week' : `Continue with ${NAMES[selected?.kind ?? 'annual']}`} onPress={buy} busy={busy} />
-        <T v="small" style={st.fine} testID="paywall-fine">{selected ? finePrint(selected) : ''}</T>
-      </View>
-    }>
+    <Screen testID="paywall" header={
       <TopBar
         left={<IconButton testID="paywall-close" name="close" label="Close" onPress={back} />}
         right={<Link testID="paywall-restore" title={restoring ? 'Checking…' : 'Restore'} onPress={async () => {
@@ -90,26 +86,34 @@ export default function Paywall(_props: { source: string }) {
           setMessage(ok ? null : 'No earlier purchase found for this account.');
         }} />}
       />
-      <View style={st.hero}>
-        <View style={st.glow} pointerEvents="none"><Glow width={340} height={180} /></View>
-        <View style={{ zIndex: 1 }}><Logo size={52} glow={false} /></View>
+    } footer={
+      <View>
+        <Button testID="paywall-buy" title={selected?.trialDays ? 'Start my free week' : `Continue with ${NAMES[selected?.kind ?? 'annual']}`} onPress={buy} busy={busy} />
+        <T v="small" style={st.fine} testID="paywall-fine">{selected ? finePrint(selected) : ''}</T>
       </View>
-      <T v="title" style={{ textAlign: 'center' }}>Go deeper, together</T>
-      <T v="body" style={{ textAlign: 'center', marginTop: space.sm }}>Porchlight Plus opens every pack and your whole history, for both of you.</T>
+    }>
+      {short ? null : (
+        <View style={st.hero}>
+          <View style={st.glow} pointerEvents="none"><Glow width={340} height={180} /></View>
+          <View style={{ zIndex: 1 }}><Logo size={52} glow={false} /></View>
+        </View>
+      )}
+      <T v="title" style={[{ textAlign: 'center' }, short && { fontSize: 24, lineHeight: 30 }]}>Go deeper, together</T>
+      {short ? null : <T v="body" style={{ textAlign: 'center', marginTop: space.sm }}>Porchlight Plus opens every pack and your whole history, for both of you.</T>}
 
-      <View style={{ marginTop: space.xl, gap: space.md }}>
+      <View style={{ marginTop: short ? space.lg : space.xl, gap: short ? space.sm : space.md }}>
         {benefits.map(([icon, title, sub]) => (
           <View key={title} style={st.benefit}>
-            <View style={st.benefitIcon}><Icon name={icon} size={20} color={colors.amberDeep} /></View>
+            <View style={[st.benefitIcon, short && { width: 32, height: 32, borderRadius: 11 }]}><Icon name={icon} size={short ? 17 : 20} color={colors.amberDeep} /></View>
             <View style={{ flex: 1 }}>
               <T v="label">{title}</T>
-              <T v="small" style={{ marginTop: 2 }}>{sub}</T>
+              {short ? null : <T v="small" style={{ marginTop: 2 }}>{sub}</T>}
             </View>
           </View>
         ))}
       </View>
 
-      <View style={{ marginTop: space.xl, gap: space.sm }} accessibilityRole="radiogroup">
+      <View style={{ marginTop: short ? space.lg : space.xl, gap: space.sm }} accessibilityRole="radiogroup">
         {plans.map((p) => {
           const on = p.kind === kind;
           const pw = perWeek(p);

@@ -33,13 +33,14 @@ export function T({ v = 'body', style, ...rest }: TextProps & { v?: Variant; sty
 }
 
 /** Full-height page on warm paper with a centered column. */
-export function Screen({ children, scroll = true, footer, testID, padTop = true }: { children: React.ReactNode; scroll?: boolean; footer?: React.ReactNode; testID?: string; padTop?: boolean }) {
+export function Screen({ children, scroll = true, footer, header, testID, padTop = true }: { children: React.ReactNode; scroll?: boolean; footer?: React.ReactNode; header?: React.ReactNode; testID?: string; padTop?: boolean }) {
   const insets = useSafeAreaInsets();
   const body = <View style={s.column}>{children}</View>;
   // Android draws edge to edge, so the window doesn't shrink for the keyboard: pad on both platforms.
   return (
     <KeyboardAvoidingView behavior={Platform.OS === 'web' ? undefined : 'padding'} style={{ flex: 1 }}>
     <View testID={testID} style={[s.screen, { paddingTop: padTop ? insets.top : 0 }]}>
+      {header ? <View style={s.header}><View style={s.column}>{header}</View></View> : null}
       {scroll ? (
         <ScrollView contentContainerStyle={[s.scroll, { paddingBottom: (footer ? space.lg : insets.bottom + space.xxl) }]} keyboardShouldPersistTaps="handled" showsVerticalScrollIndicator={false}>
           {body}
@@ -173,6 +174,7 @@ export const s = StyleSheet.create({
   scroll: { flexGrow: 1, paddingHorizontal: space.xl },
   column: { width: '100%', maxWidth: MAX_CONTENT, alignSelf: 'center', flexGrow: 1 },
   footer: { paddingHorizontal: space.xl, paddingTop: space.md, backgroundColor: colors.paper },
+  header: { paddingHorizontal: space.xl, backgroundColor: colors.paper },
   btn: { minHeight: 54, borderRadius: radius.pill, alignItems: 'center', justifyContent: 'center', paddingHorizontal: space.xl },
   btnCompact: { minHeight: 44, paddingHorizontal: space.lg },
   btnOutline: { borderWidth: 1, borderColor: colors.line },
