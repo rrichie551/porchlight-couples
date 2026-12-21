@@ -4,7 +4,7 @@
     "slug": "porchlight",
     "scheme": "porchlight",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "orientation": "default",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "backgroundColor": "#F5F0E8",

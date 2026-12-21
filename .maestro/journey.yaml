@@ -16,13 +16,17 @@ appId: app.porchlight.couples
 - tapOn:
     id: "name-input"
 - inputText: "Ana"
+- takeScreenshot: 02a-name-with-keyboard
+- assertVisible:
+    id: "name-continue"
+- hideKeyboard
 - tapOn:
     id: "name-continue"
 - extendedWaitUntil:
     visible:
       id: "invite-code"
     timeout: 15000
-- takeScreenshot: 02-invite
+- takeScreenshot: 02b-invite
 - tapOn:
     id: "invite-skip"
 - extendedWaitUntil:

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { KeyboardAvoidingView, Platform, StyleSheet, TextInput, useWindowDimensions, View } from 'react-native';
+import { StyleSheet, TextInput, useWindowDimensions, View } from 'react-native';
 import { useApp } from '../state/AppContext';
 import { CodeLetters, InviteCard } from '../components/Invite';
 import { Button, IconButton, Link, Screen, T, TopBar } from '../ui/kit';
@@ -56,7 +56,6 @@ export function NameStep({ then }: { then?: 'join' }) {
     } catch (e) { setError((e as Error).message); setBusy(false); }
   };
   return (
-    <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
       <Screen testID="name-step" footer={<Button testID="name-continue" title="Continue" onPress={go} busy={busy} disabled={!name.trim()} />}>
         <TopBar left={<IconButton name="back" label="Back" onPress={back} />} />
         <T v="kicker" style={{ marginTop: space.lg }}>Step 1 of 2</T>
@@ -80,7 +79,6 @@ export function NameStep({ then }: { then?: 'join' }) {
         {error ? <T v="small" style={{ color: colors.rose, marginTop: space.sm }}>{error}</T> : null}
         <T v="small" style={{ marginTop: space.lg }}>No email or password. Your name only shows to your partner.</T>
       </Screen>
-    </KeyboardAvoidingView>
   );
 }
 
@@ -113,7 +111,6 @@ export function JoinScreen() {
   };
   const canGoBack = !!state; // signed up already
   return (
-    <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
       <Screen testID="join" footer={
         <View style={{ gap: space.xs }}>
           <Button testID="join-submit" title="Join" onPress={go} busy={busy} disabled={clean.length !== 6} />
@@ -142,7 +139,6 @@ export function JoinScreen() {
         </View>
         {error ? <T testID="join-error" v="small" style={{ color: colors.rose, marginTop: space.md, textAlign: 'center' }}>{error}</T> : null}
       </Screen>
-    </KeyboardAvoidingView>
   );
 }
 

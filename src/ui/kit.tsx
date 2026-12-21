@@ -1,6 +1,6 @@
 import React, { useRef } from 'react';
 import {
-  ActivityIndicator, Animated, Platform, Pressable, ScrollView, StyleSheet, Text, View,
+  ActivityIndicator, Animated, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View,
   type StyleProp, type TextProps, type TextStyle, type ViewStyle,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -36,7 +36,9 @@ export function T({ v = 'body', style, ...rest }: TextProps & { v?: Variant; sty
 export function Screen({ children, scroll = true, footer, testID, padTop = true }: { children: React.ReactNode; scroll?: boolean; footer?: React.ReactNode; testID?: string; padTop?: boolean }) {
   const insets = useSafeAreaInsets();
   const body = <View style={s.column}>{children}</View>;
+  // Android draws edge to edge, so the window doesn't shrink for the keyboard: pad on both platforms.
   return (
+    <KeyboardAvoidingView behavior={Platform.OS === 'web' ? undefined : 'padding'} style={{ flex: 1 }}>
     <View testID={testID} style={[s.screen, { paddingTop: padTop ? insets.top : 0 }]}>
       {scroll ? (
         <ScrollView contentContainerStyle={[s.scroll, { paddingBottom: (footer ? space.lg : insets.bottom + space.xxl) }]} keyboardShouldPersistTaps="handled" showsVerticalScrollIndicator={false}>
@@ -45,6 +47,7 @@ export function Screen({ children, scroll = true, footer, testID, padTop = true 
       ) : <View style={[s.scroll, { flex: 1 }]}>{body}</View>}
       {footer ? <View style={[s.footer, { paddingBottom: Math.max(insets.bottom, space.lg) }]}><View style={s.column}>{footer}</View></View> : null}
     </View>
+    </KeyboardAvoidingView>
   );
 }
 

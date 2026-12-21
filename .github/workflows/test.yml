@@ -107,12 +107,18 @@ jobs:
         run: bash .github/publish-shots.sh
 
   ios-simulator:
-    name: iOS simulators (iPhone SE, iPhone 16 Pro Max, iPad)
-    runs-on: macos-15
-    timeout-minutes: 75
+    name: iOS simulators (small iPhone, large iPhone, iPad)
+    runs-on: macos-26
+    timeout-minutes: 90
     env: { EXPO_PUBLIC_E2E: '1' }
     steps:
       - uses: actions/checkout@v4
+      - name: Use the newest Xcode 26 (Expo SDK 58 needs it)
+        run: |
+          XC=$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)
+          echo "Using $XC"
+          sudo xcode-select -s "$XC"
+          xcodebuild -version
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - run: npm ci
@@ -125,34 +131,35 @@ jobs:
           set -o pipefail
           xcodebuild -workspace ios/Porchlight.xcworkspace -scheme Porchlight -configuration Release \
             -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath ios/build \
-            CODE_SIGNING_ALLOWED=NO build > xcodebuild.log 2>&1 || { grep -nE "error:|failed|FAILED" xcodebuild.log | head -60; tail -60 xcodebuild.log; exit 1; }
+            CODE_SIGNING_ALLOWED=NO build > xcodebuild.log 2>&1 || { grep -nE -A8 "error:|failed|FAILED" xcodebuild.log | grep -v "note:" | head -120; exit 1; }
           tail -5 xcodebuild.log
       - name: Install Maestro
         run: |
           curl -fsSL "https://get.maestro.mobile.dev" | bash
           echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
       - name: Run on simulators
+        env:
+          MAESTRO_DRIVER_STARTUP_TIMEOUT: 240000
         run: |
-          set -e
           APP=ios/build/Build/Products/Release-iphonesimulator/Porchlight.app
-          RUNTIME=$(xcrun simctl list runtimes -j | jq -r '[.runtimes[] | select(.platform=="iOS" and .isAvailable)] | last | .identifier')
-          echo "Runtime: $RUNTIME"
+          pick() { xcrun simctl list devices available -j | python3 -c "import json,sys,re;d=json.load(sys.stdin)['devices'];c=[x for k,v in d.items() if 'iOS' in k for x in v if re.search(sys.argv[1],x['name'])];print(c[-1]['udid'] if c else '')" "$1"; }
           mkdir -p shots
           status=0
-          for TYPE in iPhone-SE-3rd-generation iPhone-16-Pro-Max iPad-Pro-13-inch-M4; do
-            UDID=$(xcrun simctl create "$TYPE" "com.apple.CoreSimulator.SimDeviceType.$TYPE" "$RUNTIME" || true)
-            if [ -z "$UDID" ]; then echo "::warning::Device type $TYPE not available"; continue; fi
-            xcrun simctl boot "$UDID"
+          for spec in "iphone-small|iPhone (16e|17e|SE)" "iphone-large|iPhone 1[67] Pro Max" "ipad|iPad Pro 13|iPad Air 13|iPad \(A"; do
+            NAME=${spec%%|*}; PAT=${spec#*|}
+            UDID=$(pick "$PAT")
+            if [ -z "$UDID" ]; then echo "::warning::No simulator for $NAME"; continue; fi
+            xcrun simctl boot "$UDID" || true
             xcrun simctl bootstatus "$UDID" -b
             xcrun simctl install "$UDID" "$APP"
-            if ! maestro --device "$UDID" test .maestro/journey.yaml --test-output-dir "shots/$TYPE"; then
-              echo "::error::Journey failed on $TYPE"; status=1
+            if ! maestro --device "$UDID" test .maestro/journey.yaml --test-output-dir "shots/$NAME"; then
+              echo "::error::Journey failed on $NAME"; status=1
               maestro --device "$UDID" hierarchy | grep -E '"(resource-id|text|accessibilityText|identifier)"' | head -80 || true
               xcrun simctl spawn "$UDID" log show --last 3m --predicate 'process == "Porchlight"' | tail -150 || true
-              xcrun simctl io "$UDID" screenshot "shots/$TYPE/failure.png" || true
+              xcrun simctl io "$UDID" screenshot "shots/$NAME/failure.png" || true
             fi
-            xcrun simctl io "$UDID" screenshot "shots/$TYPE/final.png" || true
-            xcrun simctl shutdown "$UDID"
+            xcrun simctl io "$UDID" screenshot "shots/$NAME/final.png" || true
+            xcrun simctl shutdown "$UDID" || true
           done
           exit $status
       - if: always()

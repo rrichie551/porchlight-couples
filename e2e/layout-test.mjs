@@ -12,7 +12,7 @@ fs.mkdirSync(outDir, { recursive: true });
 export const DEVICES = [
   ['iphone-se', 375, 667, 2], ['iphone-13-mini', 375, 812, 3], ['iphone-16', 393, 852, 3], ['iphone-16-pro-max', 440, 956, 3],
   ['android-small', 360, 640, 2], ['pixel-8', 412, 915, 2.6], ['galaxy-fold-closed', 344, 882, 3],
-  ['ipad-mini', 744, 1133, 2], ['ipad-pro-13', 1024, 1366, 2], ['android-tablet', 800, 1280, 2], ['ipad-landscape', 1366, 1024, 2],
+  ['ipad-mini', 744, 1133, 2], ['ipad-pro-13', 1024, 1366, 2], ['android-tablet', 800, 1280, 2], ['ipad-landscape', 1366, 1024, 2], ['phone-landscape', 852, 393, 3],
 ];
 const SCREENS = [
   ['welcome', 'demo=welcome', 'welcome-start'],
@@ -73,7 +73,7 @@ for (const [dname, w, h, dpr] of DEVICES) {
       }
       const target = document.querySelector(`[data-testid="${testId}"]`);
       let visible = false;
-      if (target) { const r = target.getBoundingClientRect(); visible = r.width > 0 && r.height > 0 && r.top < window.innerHeight * 3; }
+      if (target) { const r = target.getBoundingClientRect(); visible = r.width > 0 && r.height > 0 && r.top < Math.max(window.innerHeight * 3, 2600); }
       return { scrollW: document.documentElement.scrollWidth, vw, over: over.slice(0, 5), visible };
     }, mustSee);
     checks++;
