@@ -119,6 +119,7 @@ export function AppProvider({ children, demo }: { children: React.ReactNode; dem
   useEffect(() => {
     let live = true;
     (async () => {
+      try {
       if (!demo) {
         const p = await loadPrefs();
         if (live) setPrefsState(p);
@@ -149,7 +150,11 @@ export function AppProvider({ children, demo }: { children: React.ReactNode; dem
       } else {
         initPurchases(null).then(() => getPlans().then(setPlans));
       }
-      if (live) setReady(true);
+      } catch (e) {
+        console.warn('Porchlight boot failed', e);
+      } finally {
+        if (live) setReady(true);
+      }
     })();
     return () => { live = false; };
   }, [api, demo]);

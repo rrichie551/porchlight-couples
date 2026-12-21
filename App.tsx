@@ -17,7 +17,7 @@ import { loadDemo } from './src/demo';
 
 function Router() {
   const { ready, route } = useApp();
-  if (!ready) return <View style={st.splash}><Logo size={84} /></View>;
+  if (!ready) return <View testID="boot-splash" accessible accessibilityLabel="Starting Porchlight" style={st.splash}><Logo size={84} /></View>;
   switch (route.name) {
     case 'welcome': return <Welcome />;
     case 'name': return <NameStep then={route.then} />;
@@ -32,12 +32,16 @@ function Router() {
 }
 
 export default function App() {
-  const [fontsLoaded] = useFonts({ Fraunces_400Regular, Fraunces_400Regular_Italic, Fraunces_500Medium, Inter_400Regular, Inter_500Medium, Inter_600SemiBold });
+  const [fontsLoaded, fontError] = useFonts({ Fraunces_400Regular, Fraunces_400Regular_Italic, Fraunces_500Medium, Inter_400Regular, Inter_500Medium, Inter_600SemiBold });
+  // Never leave someone on a blank screen: if fonts are slow or fail, carry on with system fonts.
+  const [fontWait, setFontWait] = useState(true);
+  useEffect(() => { const t = setTimeout(() => setFontWait(false), 4000); return () => clearTimeout(t); }, []);
+  const fontsReady = fontsLoaded || !!fontError || !fontWait;
   const [demo, setDemo] = useState<Demo | null | undefined>(Platform.OS === 'web' ? undefined : null);
   useEffect(() => {
     if (Platform.OS === 'web') loadDemo().then(setDemo).catch((e) => { console.error('demo failed', e); setDemo(null); });
   }, []);
-  if (demo === undefined || !fontsLoaded) return <View style={st.splash} />;
+  if (demo === undefined || !fontsReady) return <View testID="boot-fonts" accessible accessibilityLabel="Loading Porchlight" style={st.splash} />;
   return (
     <SafeAreaProvider>
       <AppProvider demo={demo}>

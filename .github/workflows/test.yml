@@ -155,7 +155,8 @@ jobs:
             if ! maestro --device "$UDID" test .maestro/journey.yaml --test-output-dir "shots/$NAME"; then
               echo "::error::Journey failed on $NAME"; status=1
               maestro --device "$UDID" hierarchy | grep -E '"(resource-id|text|accessibilityText|identifier)"' | head -80 || true
-              xcrun simctl spawn "$UDID" log show --last 3m --predicate 'process == "Porchlight"' | tail -150 || true
+              echo "--- app JavaScript log ---"
+              xcrun simctl spawn "$UDID" log show --last 8m --style compact --predicate 'subsystem == "com.facebook.react.log" OR eventMessage CONTAINS[c] "ReactNativeJS" OR eventMessage CONTAINS[c] "Unhandled JS" OR eventMessage CONTAINS[c] "RCTFatal" OR (process == "Porchlight" AND messageType == 16)' | tail -120 || true
               xcrun simctl io "$UDID" screenshot "shots/$NAME/failure.png" || true
             fi
             xcrun simctl io "$UDID" screenshot "shots/$NAME/final.png" || true
